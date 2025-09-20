@@ -1,0 +1,241 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="component_event" id="[yF~=?+.I2X~$T;qIayR" x="-490" y="-1770">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View4" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View4</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="[J,NBkcQMt{2,DGTDZd2">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id=":N-pao*I7X4kPxUK3}U9">
+            <field name="SCREEN">REFER</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="EIas~YnaVD?lC=2E5f{5" x="-530" y="-1630">
+    <mutation component_type="Label" is_generic="false" instance_name="Label3" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label3</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="G1k~|ky4,4L}tZ`qp3(l">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="~y|u}]3GV6}wuARa/QR3">
+            <field name="SCREEN">About</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="j9hL@6v}2[R^XyCnE5)x" x="-370" y="-1370">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View3" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View3</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="OTLUc6Rz$GiP{$Kwkg3c">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="DVMu,NqR0/!0{coN@8lu">
+            <field name="SCREEN">JHistory</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="D4Ty-M}*NB8O;hBf,]GD" x="-830" y="-1330">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View7" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View7</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="[M-t#EL]g~yhV`64sNQn">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="lqJpcav3#QNTuR;)qY-k">
+            <field name="SCREEN">Exchange</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="*^(}O;wxrI:@K;H[~6eM" x="-350" y="-1230">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View6" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View6</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="YFRAku3-,sV[:KXAB.ie">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="q,%AS*)874,`Q^TYYrM0">
+            <field name="SCREEN">About</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="OzY.2)YVbd{tS9lHz7^J" x="-850" y="-1050">
+    <field name="NAME">support</field>
+    <value name="VALUE">
+      <block type="text" id=":|+?30S#gF*Z_uFg++V:">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="/?z^oz5B-hn7M3o.#xfI" x="-350" y="-1050">
+    <mutation component_type="Form" is_generic="false" instance_name="menu" event_name="Initialize"></mutation>
+    <field name="COMPONENT_SELECTOR">menu</field>
+    <statement name="DO">
+      <block type="component_set_get" id="OCYMrFAV;Q4|oL@)lLNE">
+        <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Firebase_Database1"></mutation>
+        <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+        <field name="PROP">ProjectBucket</field>
+        <value name="VALUE">
+          <block type="text" id=".`[Ul1Vh^eToz1)U[sx4">
+            <field name="TEXT">SETTINGS</field>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id=";HNG-;yGorb}4bvxEqL#">
+            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+            <value name="ARG0">
+              <block type="text" id="}wzEa39Rfs0a0oEjkzP9">
+                <field name="TEXT">SUPPORT</field>
+              </block>
+            </value>
+            <value name="ARG1">
+              <block type="text" id="TgC:Nnk0go]UiGRG$Vbm">
+                <field name="TEXT">0</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="^+CPJC3Mp[0j72*kjjj6" x="-970" y="-970">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View5" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View5</field>
+    <statement name="DO">
+      <block type="component_set_get" id="0+K$B,.CB,L}*o(A^@-5">
+        <mutation component_type="ActivityStarter" set_or_get="set" property_name="DataUri" is_generic="false" instance_name="Activity_Starter1"></mutation>
+        <field name="COMPONENT_SELECTOR">Activity_Starter1</field>
+        <field name="PROP">DataUri</field>
+        <value name="VALUE">
+          <block type="lexical_variable_get" id="%4?,i}$X:c`3Ab-#+qK[">
+            <field name="VAR">global support</field>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id="dsa4N)Oj?.al/^}#@u^d">
+            <mutation component_type="ActivityStarter" method_name="StartActivity" is_generic="false" instance_name="Activity_Starter1"></mutation>
+            <field name="COMPONENT_SELECTOR">Activity_Starter1</field>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="Nc!7u#S=,4eLg](kq}p|" x="-790" y="-710">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="iuccfE%J$/S|gHV859UY">
+        <value name="IF0">
+          <block type="logic_compare" id="[fpv4Y-`cLnH!l~GiCHP">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="V*G((L^wK./lrcok43lI">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="6xIhQrv;wP8t0xepa`Gj">
+                <field name="TEXT">SUPPORT</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="FiA{IZva|LKaUQw!8!Ot">
+            <field name="VAR">global support</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="AdLbJuHy-q-e=$bZyJg_">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="%UWsHg,W}aRR}=+U[(q`" x="-270" y="-610">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View1" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View1</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="][O;(JCpQBN,%%#l.zVv">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id=":q]-_WmaujcKP-pd:s.(">
+            <field name="SCREEN">Deposit</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="PVqG22:ri%?F5TUIua_`" x="-870" y="-470">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="DataChanged"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="J!1]P@3352W77~BK/f!)">
+        <value name="IF0">
+          <block type="logic_compare" id="Q~=h45#H-o@T?MxMf.:L">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="c~o-tGC=xcwcHe67[Fx?">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="BKBVw~likYF0qQWW}dd;">
+                <field name="TEXT">SUPPORT</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="-t;GOx41Yf+o@?cvLK{I">
+            <field name="VAR">global support</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="_dQhD%k)tQ,db1%jMpu/">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="`ESy^g)*}xnhU1d[:sRT" x="-270" y="-470">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View2" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View2</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="bmD%Td!)Wh=BD~QT)Mmf">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id=":/]$u2[!w7l^_7pn!mq]">
+            <field name="SCREEN">Withdraw</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id=")8E$w||^M/cw7.VTR4X-" x="-270" y="-370">
+    <mutation component_type="Label" is_generic="false" instance_name="Label1" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label1</field>
+    <statement name="DO">
+      <block type="controls_closeScreen" id="BijkF?B#J(1X_e%7*jij"></block>
+    </statement>
+  </block>
+  <yacodeblocks ya-version="242" language-version="34"></yacodeblocks>
+</xml>

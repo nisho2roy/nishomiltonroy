@@ -1,0 +1,171 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="component_event" id="]$MFtQ(/`[jz@,$An/PO" x="-170" y="-1250">
+    <mutation component_type="Form" is_generic="false" instance_name="About" event_name="Initialize"></mutation>
+    <field name="COMPONENT_SELECTOR">About</field>
+    <statement name="DO">
+      <block type="component_set_get" id="#(FE1fPnr:z`eum=~7*Q">
+        <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Firebase_Database1"></mutation>
+        <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+        <field name="PROP">ProjectBucket</field>
+        <value name="VALUE">
+          <block type="text" id="pTo/-y4kAg.`_,HSXXc2">
+            <field name="TEXT">SETTINGS</field>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id="Zk881WGmlaBJ3X1K:ga6">
+            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+            <value name="ARG0">
+              <block type="text" id="+1sMr|K+.MR-)xTDgTgs">
+                <field name="TEXT">ABOUT US</field>
+              </block>
+            </value>
+            <value name="ARG1">
+              <block type="text" id="uyPsSdu??%F34gAMJ7GH">
+                <field name="TEXT">Sobuj Tech</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="jYAASP0NKDiTwVSC97Yl" x="-410" y="-990">
+    <mutation component_type="Network" is_generic="false" instance_name="Network1" event_name="OnDisconnect"></mutation>
+    <field name="COMPONENT_SELECTOR">Network1</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="j!Tsd1DP~/Wi?[|tvcxV">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="F#lxNZOZ;(O{Y6ZBLvqB">
+            <field name="SCREEN">Import45147C</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="bsJiPS[gV!DwJn]{xWPm" x="190" y="-890">
+    <mutation component_type="Label" is_generic="false" instance_name="Label1" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label1</field>
+    <statement name="DO">
+      <block type="controls_closeScreen" id="Gdq50/1Nph=Det!:?*hw"></block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="WTns;LME5mrTpIN_inF^" x="-30" y="-810">
+    <field name="NAME">about</field>
+    <value name="VALUE">
+      <block type="text" id="8U?IR6$W=pqC%O@$OLK^">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="?p@=MC71QU.b_=ie1.Q~" x="-150" y="-570">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="Fs@f)@1XCP~Op}X,L9?e">
+        <value name="IF0">
+          <block type="logic_compare" id="67SV,1Q)[O*9jHhx:@B[">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="![WuMhU/4x57]#tjarN;">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="`_,J9GGyMhSep{o,mf%!">
+                <field name="TEXT">ABOUT US</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="QitK)L*,QH5[KwuWfn;*">
+            <field name="VAR">global about</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="_L([iS)YEK`;ykh3nE18">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="component_set_get" id="71tVcaMQa1pMM-P*o*I:">
+                <mutation component_type="Label" set_or_get="set" property_name="Text" is_generic="false" instance_name="Label4"></mutation>
+                <field name="COMPONENT_SELECTOR">Label4</field>
+                <field name="PROP">Text</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id=":W6]dptJxx7NkkT_z|O`">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="YxjZ]^.~-qj4y`R)5ro8" x="-170" y="-410">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="DataChanged"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="C8LVu-2E/2(dHL1TLh[r">
+        <value name="IF0">
+          <block type="logic_compare" id="Ty)ANxxAd=pe9SoL71`0">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="SAr[2Uo/u:G3$WciMm}5">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="8:cDWaeUU=lhAMZV:_L*">
+                <field name="TEXT">ABOUT US</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="[+L3c9FF|KF$]vwV|X.}">
+            <field name="VAR">global about</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="-r^/_3Q%fd7=9nx.ZSAs">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="component_set_get" id="n0R8#xjtok~3=YQj9E+)">
+                <mutation component_type="Label" set_or_get="set" property_name="Text" is_generic="false" instance_name="Label4"></mutation>
+                <field name="COMPONENT_SELECTOR">Label4</field>
+                <field name="PROP">Text</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id="c[/6M$a:KneM]X:T^lXg">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <yacodeblocks ya-version="242" language-version="34"></yacodeblocks>
+</xml>

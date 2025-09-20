@@ -1,0 +1,96 @@
+[{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2020-12-25T13:10:01+0500",
+ "nonVisible": "true",
+ "iconName": "https://res.cloudinary.com/dzqb4drjv/image/upload/v1608883763/circular-speech-bubble_c0z91r.png",
+ "methods": [
+  {
+   "deprecated": "false",
+   "name": "CreateDialog",
+   "description": "Method for CreateDialog",
+   "params": [
+    {
+     "name": "layout",
+     "type": "component"
+    },
+    {
+     "name": "cancelable",
+     "type": "boolean"
+    }
+   ]
+  },
+  {
+   "deprecated": "false",
+   "name": "Dismiss",
+   "description": "Method for Dismiss",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "Show",
+   "description": "Method for Show",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "ShowToast",
+   "description": "Method for ShowToast",
+   "params": [
+    {
+     "name": "layout",
+     "type": "component"
+    },
+    {
+     "name": "duration",
+     "type": "number"
+    }
+   ]
+  }
+ ],
+ "blockProperties": [
+  {
+   "rw": "read-only",
+   "deprecated": "false",
+   "name": "LongLength",
+   "description": "Property for LongLength",
+   "type": "number"
+  },
+  {
+   "rw": "read-only",
+   "deprecated": "false",
+   "name": "ShortLength",
+   "description": "Property for ShortLength",
+   "type": "number"
+  },
+  {
+   "rw": "read-write",
+   "deprecated": "false",
+   "name": "WrapContent",
+   "description": "Property for WrapContent",
+   "type": "boolean"
+  }
+ ],
+ "helpUrl": "",
+ "type": "com.dreamers.AlphaDialog.AlphaDialog",
+ "androidMinSdk": 7,
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "AlphaDialog",
+ "helpString": "Component for AlphaDialog",
+ "properties": [],
+ "events": [
+  {
+   "deprecated": "false",
+   "name": "OnDismiss",
+   "description": "Event for OnDismiss",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "OnShow",
+   "description": "Event for OnShow",
+   "params": []
+  }
+ ]
+}]

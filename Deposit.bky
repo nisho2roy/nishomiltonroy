@@ -1,0 +1,1243 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="component_event" id="x0Rb1A*t94P?NZI$FuVU" x="-610" y="-1890">
+    <mutation component_type="Network" is_generic="false" instance_name="Network1" event_name="OnDisconnect"></mutation>
+    <field name="COMPONENT_SELECTOR">Network1</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id=";7!x#@3CfdD[1v*5B$#o">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="e8VYq9g*%rKv384,,(FP">
+            <field name="SCREEN">Import45147C</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="T;|p3`-n%PG?31+Max5f" x="-110" y="-1690">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View7" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View7</field>
+    <statement name="DO">
+      <block type="controls_if" id="=?naZ2DB/V{?EtE!ne+:">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="oOpR;CAdq`).R8cIgN8h">
+            <field name="OP">NEQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="XT8DO-$P_`SnLd;J63!@">
+                <field name="VAR">global tstatus</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="~tZ.~a8d[00Q*C=h=1-]">
+                <field name="TEXT">PENDING</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="controls_if" id="ji#qwd,x@.5XY@:l(!2O">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="~DRs6hc)/kYRitGA~.q-">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="text_length" id="EK!}I8w8XNuRxcD^_D+A">
+                    <value name="VALUE">
+                      <block type="component_set_get" id="+;K9x!e2ISZM!)5+7mI$">
+                        <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                        <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                        <field name="PROP">Text</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="text" id="-8y1Y#833BFT5NYU5_ce">
+                    <field name="TEXT">11</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="controls_if" id="XL7~EZ9F(]C{HGmr/_(:">
+                <mutation else="1"></mutation>
+                <value name="IF0">
+                  <block type="logic_compare" id="u@FPNT)~7BjW:.pRPp8u">
+                    <field name="OP">NEQ</field>
+                    <value name="A">
+                      <block type="component_set_get" id="!BFh|a?VS{CFR?ChB#T{">
+                        <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                        <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                        <field name="PROP">Text</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="text" id="$bP[~;6c~tI3kycni!=%">
+                        <field name="TEXT"></field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="controls_if" id="@z@OK@-%wIEc|7lnHT2n">
+                    <mutation else="1"></mutation>
+                    <value name="IF0">
+                      <block type="math_compare" id="$/c$tv,65TpB`j7BBMJs">
+                        <field name="OP">GTE</field>
+                        <value name="A">
+                          <block type="component_set_get" id="3%+Jor{8`r6z]ef3G!;F">
+                            <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                            <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                            <field name="PROP">Text</field>
+                          </block>
+                        </value>
+                        <value name="B">
+                          <block type="lexical_variable_get" id="7aSEPK[%@yLofO8W{Sn!">
+                            <field name="VAR">global minimum_deposit</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <statement name="DO0">
+                      <block type="component_set_get" id="/!|sCEP4NE}(ClgOvB`d">
+                        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+                        <field name="COMPONENT_SELECTOR">Clock1</field>
+                        <field name="PROP">TimerEnabled</field>
+                        <value name="VALUE">
+                          <block type="logic_boolean" id="UY_S*;@NeL792E,.q+J~">
+                            <field name="BOOL">TRUE</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="component_set_get" id="ru9p}7??L.YemYsvV?32">
+                            <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Main"></mutation>
+                            <field name="COMPONENT_SELECTOR">Main</field>
+                            <field name="PROP">Visible</field>
+                            <value name="VALUE">
+                              <block type="logic_false" id="gu!+$2Xx3[QO`Ida!1+Y">
+                                <field name="BOOL">FALSE</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="component_set_get" id="U)0Q^q1HEnwxIFme.flw">
+                                <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Second"></mutation>
+                                <field name="COMPONENT_SELECTOR">Second</field>
+                                <field name="PROP">Visible</field>
+                                <value name="VALUE">
+                                  <block type="logic_boolean" id="J7y0~^ilb]X~l82f^Sjt">
+                                    <field name="BOOL">TRUE</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </statement>
+                    <statement name="ELSE">
+                      <block type="component_method" id="$hc}+LCD?AyQ[XOVHIr)">
+                        <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                        <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                        <value name="ARG0">
+                          <block type="text_join" id="H41iADRl_SiVU^_;o{ad">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="{NPV3K#8d1=ngmU)r9Z_">
+                                <field name="TEXT">Minimum Deposit </field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="lexical_variable_get" id="c];]$hQGxuvOLfTkuler">
+                                <field name="VAR">global minimum_deposit</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </statement>
+                  </block>
+                </statement>
+                <statement name="ELSE">
+                  <block type="component_method" id="X#/@ttH{T8tPWbATd]0?">
+                    <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                    <value name="ARG0">
+                      <block type="text" id="vNC4!fptEB7Sa9bQ;1E[">
+                        <field name="TEXT">Enter amount you send</field>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="component_method" id="7B$:CdI3~j9pBHE=cmgW">
+                <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                <value name="ARG0">
+                  <block type="text" id="Db`!]2^Z%jk`B={Z4o9E">
+                    <field name="TEXT">Enter 11 digits number</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="component_method" id="^sCX|(53mDecM{pK[R+x">
+            <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+            <field name="COMPONENT_SELECTOR">Snackbar1</field>
+            <value name="ARG0">
+              <block type="text" id="{=p(TJN(LUE3EMLbL-6~">
+                <field name="TEXT">Previous Transaction Pending</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="7;=-VX?u*VNJy@6o1pOP" x="-590" y="-1550">
+    <mutation component_type="Label" is_generic="false" instance_name="Label3" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label3</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="eNSB7]v4~V/k:s*I@P^V">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="F-9StSoes]K96ut4^v!y">
+            <field name="SCREEN">History</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id=":|7B%J8;:YMYG7K24|Qa" x="-890" y="-1530">
+    <field name="NAME">copy</field>
+    <value name="VALUE">
+      <block type="text" id="N9$,Emd?jaolf{T7+!0S">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="qvn]og-H[#Uu@|*7e2~^" x="930" y="-1510">
+    <mutation component_type="Clock" is_generic="false" instance_name="Clock1" event_name="Timer"></mutation>
+    <field name="COMPONENT_SELECTOR">Clock1</field>
+    <statement name="DO">
+      <block type="component_set_get" id="d[%*XMa}IRIg7%m|zju2">
+        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+        <field name="COMPONENT_SELECTOR">Clock1</field>
+        <field name="PROP">TimerEnabled</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="TUTvImSde{N/iAquQOIE">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="component_set_get" id="cP8NR:xDhb1AHHNgx`lE">
+            <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Settings"></mutation>
+            <field name="COMPONENT_SELECTOR">Settings</field>
+            <field name="PROP">ProjectBucket</field>
+            <value name="VALUE">
+              <block type="text_join" id="~?[WbSPS8edR_^lY*KD=">
+                <mutation items="4"></mutation>
+                <value name="ADD0">
+                  <block type="text" id="[ZFmYnTD(^@8m|1(gVC,">
+                    <field name="TEXT">DEPOSIT/</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="component_method" id="0i:#CL:?oCxb-l~U.04#">
+                    <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                    <value name="ARG0">
+                      <block type="text" id="2}``Cs.UJ[D3iICU[kK0">
+                        <field name="TEXT">NUMBER</field>
+                      </block>
+                    </value>
+                    <value name="ARG1">
+                      <block type="text" id="+,p-qdt.]930u-N}B0%y">
+                        <field name="TEXT"></field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="text" id="{md@j6JZterB|?|13k1@">
+                    <field name="TEXT">/</field>
+                  </block>
+                </value>
+                <value name="ADD3">
+                  <block type="math_add" id="d0UEFecE+,=(St%7N`T|">
+                    <mutation items="2"></mutation>
+                    <value name="NUM0">
+                      <block type="lexical_variable_get" id=".oP*Xf]ycNm/(XVbbaqc">
+                        <field name="VAR">global tcode</field>
+                      </block>
+                    </value>
+                    <value name="NUM1">
+                      <block type="math_number" id="T7Vk|}YVJtAA+$K@TgQC">
+                        <field name="NUM">1</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="component_method" id="O*-4,=.Vc;+qe~lYhe|s">
+                <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Settings"></mutation>
+                <field name="COMPONENT_SELECTOR">Settings</field>
+                <value name="ARG0">
+                  <block type="text" id="ph!ZCN_@3$8P+.=}X3WC">
+                    <field name="TEXT">SENDER NUMBER</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="component_set_get" id="uI=z#u{:e6y}:?8$e[)t">
+                    <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                    <field name="PROP">Text</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_method" id="BDpQjdhoQ6-ZDoKAYntK">
+                    <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Settings"></mutation>
+                    <field name="COMPONENT_SELECTOR">Settings</field>
+                    <value name="ARG0">
+                      <block type="text" id="6lyCDkn8V;7+iv}{QE0w">
+                        <field name="TEXT">AMOUNT</field>
+                      </block>
+                    </value>
+                    <value name="ARG1">
+                      <block type="component_set_get" id="/v~I^HnBGpsH-w,uz.js">
+                        <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                        <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                        <field name="PROP">Text</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="component_method" id="EGk/faGtpM3UCDY8P3S_">
+                        <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Settings"></mutation>
+                        <field name="COMPONENT_SELECTOR">Settings</field>
+                        <value name="ARG0">
+                          <block type="text" id="#aOgtou,h?xT5?)_!xF9">
+                            <field name="TEXT">STATUS</field>
+                          </block>
+                        </value>
+                        <value name="ARG1">
+                          <block type="text" id="!^i?z_$uEj]7$bw3~Fb$">
+                            <field name="TEXT">PENDING</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="component_method" id="m{vT4A@GXS,]T~Z5USk2">
+                            <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Settings"></mutation>
+                            <field name="COMPONENT_SELECTOR">Settings</field>
+                            <value name="ARG0">
+                              <block type="text" id="#Vy$/+B]^sHo,0:;#3,(">
+                                <field name="TEXT">METHOD</field>
+                              </block>
+                            </value>
+                            <value name="ARG1">
+                              <block type="component_set_get" id="VriejhoqH;I`QIHF{g+H">
+                                <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                                <field name="COMPONENT_SELECTOR">Spinner1</field>
+                                <field name="PROP">Selection</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="component_method" id="hp`xP#XsgOKhnadg]Ly|">
+                                <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Settings"></mutation>
+                                <field name="COMPONENT_SELECTOR">Settings</field>
+                                <value name="ARG0">
+                                  <block type="text" id="6vB9:0blSmY*I-GbmOjs">
+                                    <field name="TEXT">DATE</field>
+                                  </block>
+                                </value>
+                                <value name="ARG1">
+                                  <block type="component_method" id="O`tqf#z_W(P+_v@tL{rr">
+                                    <mutation component_type="Clock" method_name="FormatDateTime" is_generic="false" instance_name="Clock1"></mutation>
+                                    <field name="COMPONENT_SELECTOR">Clock1</field>
+                                    <value name="ARG0">
+                                      <block type="component_method" id="[IV:+~UKA+*5f~C8I{UM">
+                                        <mutation component_type="Clock" method_name="Now" is_generic="false" instance_name="Clock1"></mutation>
+                                        <field name="COMPONENT_SELECTOR">Clock1</field>
+                                      </block>
+                                    </value>
+                                    <value name="ARG1">
+                                      <block type="text" id="#_%j|*%;u,x)J17!bV,3">
+                                        <field name="TEXT">MM/dd/yyyy hh:mm:ss a</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="component_set_get" id="KO@=TF8y:wqO+1`Ih9ND">
+                                    <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="St"></mutation>
+                                    <field name="COMPONENT_SELECTOR">St</field>
+                                    <field name="PROP">ProjectBucket</field>
+                                    <value name="VALUE">
+                                      <block type="text_join" id="__`n#G/WgwDo[E^sy2k|">
+                                        <mutation items="4"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="/XZtRpItoGR2O5A=O,y-">
+                                            <field name="TEXT">TRANSACTION/</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="component_method" id="ps%,VERv$87jxb)#0HA#">
+                                            <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                                            <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                                            <value name="ARG0">
+                                              <block type="text" id="93KBXeCxgFT01LdY|qVd" collapsed="true">
+                                                <field name="TEXT">NUMBER</field>
+                                              </block>
+                                            </value>
+                                            <value name="ARG1">
+                                              <block type="text" id="AR0GUe4BTr=9IMk;cy9D">
+                                                <field name="TEXT"></field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="ADD2">
+                                          <block type="text" id="fE`-O=liA`XF;w},4q66">
+                                            <field name="TEXT">/</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD3">
+                                          <block type="math_add" id="]Klu?.JF!2l2KOZGqQ.{">
+                                            <mutation items="2"></mutation>
+                                            <value name="NUM0">
+                                              <block type="lexical_variable_get" id="7Y}lqe@@{a#LO9hi=~@}">
+                                                <field name="VAR">global tcode</field>
+                                              </block>
+                                            </value>
+                                            <value name="NUM1">
+                                              <block type="math_number" id="3DnhsKzZv?T}De]5)r^K">
+                                                <field name="NUM">1</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="component_method" id="?t3%{Qp1@Jy9}fX`I6yJ">
+                                        <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                        <field name="COMPONENT_SELECTOR">St</field>
+                                        <value name="ARG0">
+                                          <block type="text" id="gg=m`4zGMyS8@@rLL6)p">
+                                            <field name="TEXT">NUMBER</field>
+                                          </block>
+                                        </value>
+                                        <value name="ARG1">
+                                          <block type="component_set_get" id="l;j9a=qsugIoH!:M3fyJ">
+                                            <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                                            <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                                            <field name="PROP">Text</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="component_method" id="gJ|IG?#txqZcN`C}oPp/">
+                                            <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                            <field name="COMPONENT_SELECTOR">St</field>
+                                            <value name="ARG0">
+                                              <block type="text" id="KdVYvV8*SMzfrjW0Qdu0">
+                                                <field name="TEXT">AMOUNT</field>
+                                              </block>
+                                            </value>
+                                            <value name="ARG1">
+                                              <block type="component_set_get" id="YRy2OD1#$5o/@:]$`78?">
+                                                <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                                                <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                                                <field name="PROP">Text</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="component_method" id="F5-UXbnKv6=zV^%Fq`TD">
+                                                <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                                <field name="COMPONENT_SELECTOR">St</field>
+                                                <value name="ARG0">
+                                                  <block type="text" id="J`lZrej=D$}QnTj_7NLl">
+                                                    <field name="TEXT">STATUS</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ARG1">
+                                                  <block type="text" id="z`gti1ZF,3WCyco}IaMV">
+                                                    <field name="TEXT">PENDING</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="component_method" id="~MRK=IqRt0~H.u_3@!V$">
+                                                    <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                                    <field name="COMPONENT_SELECTOR">St</field>
+                                                    <value name="ARG0">
+                                                      <block type="text" id="J:/qW?{$fckfzkoI];|B">
+                                                        <field name="TEXT">MODE</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ARG1">
+                                                      <block type="text" id="wQw)t)xT[k9or@q3p80m">
+                                                        <field name="TEXT">DEPOSIT</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="component_method" id="{x*ZtuMLE,K{yj,Wh1f-">
+                                                        <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                                        <field name="COMPONENT_SELECTOR">St</field>
+                                                        <value name="ARG0">
+                                                          <block type="text" id="n}jmh0AmEB}/i$J3A#pc">
+                                                            <field name="TEXT">METHOD</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ARG1">
+                                                          <block type="component_set_get" id="-{s76v-LBoGi;f(Cc=w4">
+                                                            <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                                                            <field name="COMPONENT_SELECTOR">Spinner1</field>
+                                                            <field name="PROP">Selection</field>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="component_method" id="F@l4+19.yl~bG}5KtBKy">
+                                                            <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="St"></mutation>
+                                                            <field name="COMPONENT_SELECTOR">St</field>
+                                                            <value name="ARG0">
+                                                              <block type="text" id="%c?ZP?!V*@ghgKr*s.In">
+                                                                <field name="TEXT">DATE</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ARG1">
+                                                              <block type="component_method" id=",{A.qvO.-:OAm,HmV5}E">
+                                                                <mutation component_type="Clock" method_name="FormatDateTime" is_generic="false" instance_name="Clock1"></mutation>
+                                                                <field name="COMPONENT_SELECTOR">Clock1</field>
+                                                                <value name="ARG0">
+                                                                  <block type="component_method" id="?5glj}-C^;83,3ux7BrO">
+                                                                    <mutation component_type="Clock" method_name="Now" is_generic="false" instance_name="Clock1"></mutation>
+                                                                    <field name="COMPONENT_SELECTOR">Clock1</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ARG1">
+                                                                  <block type="text" id="AT9N_6q91Y5dir}7K4(8">
+                                                                    <field name="TEXT">MM/dd/yyyy hh:mm:ss a</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="component_set_get" id="F+s[^P|Yd.G#}vsZ#o81">
+                                                                <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Info"></mutation>
+                                                                <field name="COMPONENT_SELECTOR">Info</field>
+                                                                <field name="PROP">ProjectBucket</field>
+                                                                <value name="VALUE">
+                                                                  <block type="text_join" id="TH+8od!]5gZ+L-IU(x)u">
+                                                                    <mutation items="2"></mutation>
+                                                                    <value name="ADD0">
+                                                                      <block type="text" id="Y@uI%U)[p)xbk^^*+`:.">
+                                                                        <field name="TEXT">USER/</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="ADD1">
+                                                                      <block type="component_method" id="GA%Z+3ZoWtq6Q%d?sZG9">
+                                                                        <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                                                                        <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                                                                        <value name="ARG0">
+                                                                          <block type="text" id="y$%tbI*U./Z0q~e7l%C-">
+                                                                            <field name="TEXT">NUMBER</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="ARG1">
+                                                                          <block type="text" id="{Owdp:uO}{VfK{M/-^WF">
+                                                                            <field name="TEXT"></field>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="component_method" id="G:nbfE5L++GWGhd;EP_N">
+                                                                    <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Info"></mutation>
+                                                                    <field name="COMPONENT_SELECTOR">Info</field>
+                                                                    <value name="ARG0">
+                                                                      <block type="text" id="kZSg:BcUzR?ITZLGD0LS">
+                                                                        <field name="TEXT">DEPOSIT STATUS</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="ARG1">
+                                                                      <block type="text" id="*S6~{RE)2P`zeW:kDPrs">
+                                                                        <field name="TEXT">PENDING</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="component_method" id="xE~6pwlBg{zU)^XlgeM6">
+                                                                        <mutation component_type="FirebaseDB" method_name="StoreValue" is_generic="false" instance_name="Info"></mutation>
+                                                                        <field name="COMPONENT_SELECTOR">Info</field>
+                                                                        <value name="ARG0">
+                                                                          <block type="text" id="H3Btc-NfLT%6VDG-AlBM">
+                                                                            <field name="TEXT">TRANSACTION CODE</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="ARG1">
+                                                                          <block type="math_add" id="-qo,Iw`$s:}JT$u=R~Mp">
+                                                                            <mutation items="2"></mutation>
+                                                                            <value name="NUM0">
+                                                                              <block type="lexical_variable_get" id=":v3`9XQ$n/N%1I2)XvD3">
+                                                                                <field name="VAR">global tcode</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="NUM1">
+                                                                              <block type="math_number" id="#7*j0:@rP!tzI87Oa%x|">
+                                                                                <field name="NUM">1</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="component_set_get" id="5HF3GMb|38szpIw2ZOR2">
+                                                                            <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Second"></mutation>
+                                                                            <field name="COMPONENT_SELECTOR">Second</field>
+                                                                            <field name="PROP">Visible</field>
+                                                                            <value name="VALUE">
+                                                                              <block type="logic_boolean" id="ONI!lL=2KmiiksaaUtcZ">
+                                                                                <field name="BOOL">FALSE</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <next>
+                                                                              <block type="component_set_get" id="V4Dh0(6/8Az7$GA|w8K7">
+                                                                                <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Main"></mutation>
+                                                                                <field name="COMPONENT_SELECTOR">Main</field>
+                                                                                <field name="PROP">Visible</field>
+                                                                                <value name="VALUE">
+                                                                                  <block type="logic_false" id="xYQT3^V9[Ezz=V+l(SLm">
+                                                                                    <field name="BOOL">TRUE</field>
+                                                                                  </block>
+                                                                                </value>
+                                                                                <next>
+                                                                                  <block type="component_method" id="}:e+a}-oqt0Mm;c,hiQZ">
+                                                                                    <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                                                                                    <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                                                                                    <value name="ARG0">
+                                                                                      <block type="text" id="U98`MRM{#t9@LiYLf/.h">
+                                                                                        <field name="TEXT">Request Send Successfully</field>
+                                                                                      </block>
+                                                                                    </value>
+                                                                                  </block>
+                                                                                </next>
+                                                                              </block>
+                                                                            </next>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id=";VsPP+^CojZ4Z_H,N-Yz" x="-890" y="-1270">
+    <mutation component_type="Spinner" is_generic="false" instance_name="Spinner1" event_name="AfterSelecting"></mutation>
+    <field name="COMPONENT_SELECTOR">Spinner1</field>
+    <statement name="DO">
+      <block type="controls_if" id="L(^f9eRK:9S+!TG*?$5t">
+        <value name="IF0">
+          <block type="logic_compare" id="IM9cY-h~:B(PK{V!-N4t">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="89{OP~B8JaL.P[zg:s)K">
+                <mutation>
+                  <eventparam name="selection"></eventparam>
+                </mutation>
+                <field name="VAR">selection</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="component_set_get" id="6GHhcGRU+cO0)Z}F48MR">
+                <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                <field name="COMPONENT_SELECTOR">Spinner1</field>
+                <field name="PROP">Selection</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="component_set_get" id="kCN,~6gZ2J6~-6,)X44B">
+            <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Settings"></mutation>
+            <field name="COMPONENT_SELECTOR">Settings</field>
+            <field name="PROP">ProjectBucket</field>
+            <value name="VALUE">
+              <block type="text" id=";U3;WC}M`)Hn$a`.7c+d">
+                <field name="TEXT">SETTINGS</field>
+              </block>
+            </value>
+            <next>
+              <block type="component_method" id="5:{ZB$j6#!C#JDWDMw*F">
+                <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Settings"></mutation>
+                <field name="COMPONENT_SELECTOR">Settings</field>
+                <value name="ARG0">
+                  <block type="component_set_get" id="qEDHGU7)^qCc(71ARe,-">
+                    <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Spinner1</field>
+                    <field name="PROP">Selection</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="text" id="v:q4yzy1vx%gzEg]5{R|">
+                    <field name="TEXT">01866736702</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="r;!E3s#gGtv^eFuPs6K~" x="410" y="-1050">
+    <mutation component_type="Label" is_generic="false" instance_name="Label1" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label1</field>
+    <statement name="DO">
+      <block type="controls_closeScreen" id="e3`2||1GFRaJ]^vvz;4Q"></block>
+    </statement>
+  </block>
+  <block type="global_declaration" id=";eu4-,-M|N.j1bt4ck!g" x="-170" y="-930">
+    <field name="NAME">tstatus</field>
+    <value name="VALUE">
+      <block type="text" id="YY8H*mX{)`+9nTaei0*p">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="7.aL9*1w,XR.FA9zaugl" x="-890" y="-890">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Settings" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Settings</field>
+    <statement name="DO">
+      <block type="controls_if" id="9=]K4Yd[ii]vUvi6R~-H">
+        <value name="IF0">
+          <block type="logic_compare" id="~.yu66KJ/?Ly?~e7I4r7">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="Sgo^t2T;Me3p|KnCh/WH">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="component_set_get" id="4XLq0Rq7_JRX-2G)*#$f">
+                <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                <field name="COMPONENT_SELECTOR">Spinner1</field>
+                <field name="PROP">Selection</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="component_set_get" id="H+8V[+E8nbN#HQ(7-:2/">
+            <mutation component_type="Label" set_or_get="set" property_name="Text" is_generic="false" instance_name="Label6"></mutation>
+            <field name="COMPONENT_SELECTOR">Label6</field>
+            <field name="PROP">Text</field>
+            <value name="VALUE">
+              <block type="text_join" id="qTc10L=}9x)SpdD59`l}">
+                <mutation items="3"></mutation>
+                <value name="ADD0">
+                  <block type="component_set_get" id="i.2uz+n9odkU9fpGJFRy">
+                    <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Spinner1</field>
+                    <field name="PROP">Selection</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="2EM!qFzzJbf=}qU,%3Ke">
+                    <field name="TEXT"> :- </field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="lexical_variable_get" id="zoXB{g,7n~vG7A/RNn1h">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="lexical_variable_set" id="IB?}pyY@j+c(U{|gI?B^">
+                <field name="VAR">global copy</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id="kDgK*U%vc}HBbpMVv:tB">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="R18bNREIQn//o?9py}4L" x="-170" y="-890">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Info" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Info</field>
+    <statement name="DO">
+      <block type="controls_if" id="^^gT_N}*vt#/PGE;,TlY">
+        <value name="IF0">
+          <block type="logic_compare" id="Y|lq_2T2]ajbf$KRp~][">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="tI%.s/5EmA~oM9!XT0m8">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="u@.A[.b_Tk9o;j/s5pza">
+                <field name="TEXT">DEPOSIT STATUS</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="nb+xP:|B2~#nHE#wLoxx">
+            <field name="VAR">global tstatus</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="1v/q)4W!V;6HQg36_fN!">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="controls_if" id="2/E1zYa-=4-[c3sGTs[A">
+            <value name="IF0">
+              <block type="logic_compare" id="-n(cHD+z7[;bv=%.B$r3">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="lexical_variable_get" id="rn=e{e[@mMmnZCPLQr)9">
+                    <mutation>
+                      <eventparam name="tag"></eventparam>
+                    </mutation>
+                    <field name="VAR">tag</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="text" id="[qC/D7WJjo-~jyOG:=7_">
+                    <field name="TEXT">TRANSACTION CODE</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="lexical_variable_set" id="gnpN2PoxqtBCu*CP6V~b">
+                <field name="VAR">global tcode</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id="v#[unwH(7Rt|jPg1wuVe">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="fYC/hzo@utSNW)f+SMi," x="370" y="-870">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Info" event_name="DataChanged"></mutation>
+    <field name="COMPONENT_SELECTOR">Info</field>
+    <statement name="DO">
+      <block type="controls_if" id="8vTDX[K#!N$n96}!j,uz">
+        <value name="IF0">
+          <block type="logic_compare" id="qTpXj9GoN[-NVmmAM+aq">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="PJ[(V-Flhx)wRe9eo9#|">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="=DC9)A]_g!%oh!8YyFBU">
+                <field name="TEXT">DEPOSIT STATUS</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="8t%{sc.7V?eKTf@MWUP1">
+            <field name="VAR">global tstatus</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="An?~!`[TYR][:Wim`=dD">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="controls_if" id="+}T[om50|`gpKhgX|3dd">
+            <value name="IF0">
+              <block type="logic_compare" id="Fxk`[ygH@8hPFA0.[HL|">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="lexical_variable_get" id="1i32rNeTxCW-O27$gD-c">
+                    <mutation>
+                      <eventparam name="tag"></eventparam>
+                    </mutation>
+                    <field name="VAR">tag</field>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="text" id="qk_Wo%AT?J1aA;oKugik">
+                    <field name="TEXT">TRANSACTION CODE</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="lexical_variable_set" id="(t^ZI7}]P{*?P#gd1+g+">
+                <field name="VAR">global tcode</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id="y}z1)J9=5{ct[NIw.oLB">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="3W(*tIGxWaxW$V^.5Cxx" x="-897" y="-644">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Settings" event_name="DataChanged"></mutation>
+    <field name="COMPONENT_SELECTOR">Settings</field>
+    <statement name="DO">
+      <block type="controls_if" id="tC8e^FC3Rs/t75r8~xg0">
+        <value name="IF0">
+          <block type="logic_compare" id="nR+N%XV51Y1w!5B5k3B~">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="j!+.W5}^qRpq`INY{C|{">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="component_set_get" id="+,r_/U?uM1?`/WXLenmo">
+                <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                <field name="COMPONENT_SELECTOR">Spinner1</field>
+                <field name="PROP">Selection</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="component_set_get" id="m^8wX)QO]}ziE*]6dMkA">
+            <mutation component_type="Label" set_or_get="set" property_name="Text" is_generic="false" instance_name="Label6"></mutation>
+            <field name="COMPONENT_SELECTOR">Label6</field>
+            <field name="PROP">Text</field>
+            <value name="VALUE">
+              <block type="text_join" id="%*tY^jg7ETbhkAoV?!_X">
+                <mutation items="3"></mutation>
+                <value name="ADD0">
+                  <block type="component_set_get" id="`#?3lMUfHfck%F`@-mw~">
+                    <mutation component_type="Spinner" set_or_get="get" property_name="Selection" is_generic="false" instance_name="Spinner1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Spinner1</field>
+                    <field name="PROP">Selection</field>
+                  </block>
+                </value>
+                <value name="ADD1">
+                  <block type="text" id="yFE-lS2Vd}w!E`kp~2tH">
+                    <field name="TEXT"> :- </field>
+                  </block>
+                </value>
+                <value name="ADD2">
+                  <block type="lexical_variable_get" id="l2zKeqF3u-CSPVi2*cj`">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="lexical_variable_set" id="7Zt01Hyzo}o~p4tpR@,V">
+                <field name="VAR">global copy</field>
+                <value name="VALUE">
+                  <block type="lexical_variable_get" id="v-;f#-1jz%`/AG.7*/b/">
+                    <mutation>
+                      <eventparam name="value"></eventparam>
+                    </mutation>
+                    <field name="VAR">value</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="hxQu1hNGe6,%9]RN{{62" x="-130" y="-610">
+    <field name="NAME">tcode</field>
+    <value name="VALUE">
+      <block type="text" id="9~UO=Uqkk3K:Ftm}Q2,4">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="vpx`#-dMK*ukLT+o-d_)" x="-170" y="-530">
+    <mutation component_type="Form" is_generic="false" instance_name="Deposit" event_name="Initialize"></mutation>
+    <field name="COMPONENT_SELECTOR">Deposit</field>
+    <statement name="DO">
+      <block type="component_set_get" id="4T`doeFw#1Wf{~m#RjKB">
+        <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Info"></mutation>
+        <field name="COMPONENT_SELECTOR">Info</field>
+        <field name="PROP">ProjectBucket</field>
+        <value name="VALUE">
+          <block type="text_join" id="L_UJlunz^VF8)@l?m%6q">
+            <mutation items="2"></mutation>
+            <value name="ADD0">
+              <block type="text" id="!W;)lcy-^PUQS8-.nZp9">
+                <field name="TEXT">USER/</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="component_method" id="-pP?%rU-`P=Z!|G(5piK">
+                <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                <value name="ARG0">
+                  <block type="text" id="!lAeRE10kZ7v4OgU~cQ8" collapsed="true">
+                    <field name="TEXT">NUMBER</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="text" id="G*%Vg){Upo+J(=Tji!dT">
+                    <field name="TEXT"></field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id="oAQ`~8/RAK$iN1jRAr-#">
+            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Info"></mutation>
+            <field name="COMPONENT_SELECTOR">Info</field>
+            <value name="ARG0">
+              <block type="text" id=":a+bQEr.n!s|8PUHtR7]">
+                <field name="TEXT">DEPOSIT STATUS</field>
+              </block>
+            </value>
+            <value name="ARG1">
+              <block type="text" id="J45dPh-}a(P0~e39!1x^">
+                <field name="TEXT">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="component_method" id="?s-10)Ic_XYiBKwsYX|`">
+                <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Info"></mutation>
+                <field name="COMPONENT_SELECTOR">Info</field>
+                <value name="ARG0">
+                  <block type="text" id="vmq/}Z0UMlhqWys?w=/f">
+                    <field name="TEXT">TRANSACTION CODE</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="text" id="l|)v51$X)Wkl{=(/om;6">
+                    <field name="TEXT">5050</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_set_get" id="A2vt|].ZLQPHw,N#!u3H">
+                    <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="St"></mutation>
+                    <field name="COMPONENT_SELECTOR">St</field>
+                    <field name="PROP">ProjectBucket</field>
+                    <value name="VALUE">
+                      <block type="text" id="@,}N%yQq;6*fJlOuMqzo">
+                        <field name="TEXT">SETTINGS</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="component_method" id="o.1,V5LW6m%Lqxna701^">
+                        <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="St"></mutation>
+                        <field name="COMPONENT_SELECTOR">St</field>
+                        <value name="ARG0">
+                          <block type="text" id="bJ,s+{$,[;3z}rJ/eG-(">
+                            <field name="TEXT">MINIMUM DEPOSIT</field>
+                          </block>
+                        </value>
+                        <value name="ARG1">
+                          <block type="text" id="fw|Aqj@v%{#f3D|(ET}E">
+                            <field name="TEXT">10</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="oW1N3)rd:yRX~6K#13kn" x="-810" y="-230">
+    <mutation component_type="Label" is_generic="false" instance_name="Label7" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label7</field>
+    <statement name="DO">
+      <block type="component_method" id="lZx}[w$R`5S#71r9tKDv">
+        <mutation component_type="DeviceTools" method_name="Copy" is_generic="false" instance_name="Device_Utilities1"></mutation>
+        <field name="COMPONENT_SELECTOR">Device_Utilities1</field>
+        <value name="ARG0">
+          <block type="lexical_variable_get" id="UW9:#oY:_MV~LxWVO/gu">
+            <field name="VAR">global copy</field>
+          </block>
+        </value>
+        <value name="ARG1">
+          <block type="lexical_variable_get" id="B@Xph[.])So|z/wmgG-[">
+            <field name="VAR">global copy</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="m=A474LlW[~iz@)*I#z$" x="110" y="-70">
+    <field name="NAME">minimum_deposit</field>
+    <value name="VALUE">
+      <block type="text" id="26bRtJ{0(ja`j0ICIo9V">
+        <field name="TEXT"></field>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="E]*Ot+{}M.^_@@RqyU0:" x="-170" y="-50">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="St" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">St</field>
+    <statement name="DO">
+      <block type="controls_if" id=")FI!rPDPEBxx1w`a+)OV">
+        <value name="IF0">
+          <block type="logic_compare" id="|Db)##)VB/kv2XRs}VNn">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="+^wPGyC,c5P(Iza$b{#E">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="NgpUFLUT9!{L}o.q+P31">
+                <field name="TEXT">MINIMUM DEPOSIT</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="KGaB=zv+).AauE1#q8tP">
+            <field name="VAR">global minimum_deposit</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id="$;f?Vepjicmm]R%lbPr[">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="Knw))|*|r}-ZqPQO2@xW" x="-170" y="110">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="St" event_name="DataChanged"></mutation>
+    <field name="COMPONENT_SELECTOR">St</field>
+    <statement name="DO">
+      <block type="controls_if" id=":T^l289#U}.~ATln(Zf+">
+        <value name="IF0">
+          <block type="logic_compare" id="@QF5ZT=?Y;D*0Qqu[Q,)">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="cpDz;jkG-i_{V*XB9^T:">
+                <mutation>
+                  <eventparam name="tag"></eventparam>
+                </mutation>
+                <field name="VAR">tag</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="text" id="~Ma7Y#XRwV%ZGU;=F~4N">
+                <field name="TEXT">MINIMUM DEPOSIT</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lexical_variable_set" id="mV|Zw`u|hr+7?e?Yaf)Q">
+            <field name="VAR">global minimum_deposit</field>
+            <value name="VALUE">
+              <block type="lexical_variable_get" id=")p~n:4!KIiN#;}rA#lHa">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <yacodeblocks ya-version="242" language-version="34"></yacodeblocks>
+</xml>

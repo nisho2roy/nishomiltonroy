@@ -1,0 +1,1385 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="component_event" id="=nnc2N7MaM-9e_huBXf." x="-130" y="-1150">
+    <mutation component_type="Network" is_generic="false" instance_name="Network1" event_name="OnDisconnect"></mutation>
+    <field name="COMPONENT_SELECTOR">Network1</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="tNPieOfuBG1V9Ms=3V{2">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="osY0-4MUDXfZ^{d4J50x">
+            <field name="SCREEN">Import45147C</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="?.HXI/1K]15Af90{$KG~" x="-170" y="-910">
+    <field name="NAME">list</field>
+    <value name="VALUE">
+      <block type="lists_create_with" id="wBiC1cSZ#3.,q*fd|u/q">
+        <mutation items="0"></mutation>
+      </block>
+    </value>
+  </block>
+  <block type="global_declaration" id="I|,M!`z0mWU2*7Dk{~R~" x="-350" y="-790">
+    <field name="NAME">switch</field>
+    <value name="VALUE">
+      <block type="math_number" id="M}m8u2oH}.NUeWs7|EWV">
+        <field name="NUM">0</field>
+      </block>
+    </value>
+  </block>
+  <block type="global_declaration" id="evvD[Tt!EcJhm4BkgDK." x="-210" y="-710">
+    <field name="NAME">d_Earning</field>
+    <value name="VALUE">
+      <block type="lists_create_with" id="k~V_Z2SxuFKa~w+moB~]">
+        <mutation items="0"></mutation>
+      </block>
+    </value>
+  </block>
+  <block type="global_declaration" id="$G^Yd9PZf~wpUi[Pf`@=" x="-190" y="-670">
+    <field name="NAME">t_Earnings</field>
+    <value name="VALUE">
+      <block type="lists_create_with" id="(2g_:rBYWHoXDy8_Ii)B">
+        <mutation items="0"></mutation>
+      </block>
+    </value>
+  </block>
+  <block type="global_declaration" id="sW+gs:VpS6M-N+%:[z.g" x="-170" y="-630">
+    <field name="NAME">Duration</field>
+    <value name="VALUE">
+      <block type="lists_create_with" id="euBI(S]b*Nis;_3w#~*!">
+        <mutation items="0"></mutation>
+      </block>
+    </value>
+  </block>
+  <block type="component_event" id="J,#^/O)OK~Ao]QYt+lbq" x="350" y="-650">
+    <mutation component_type="Label" is_generic="false" instance_name="Label1" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label1</field>
+    <statement name="DO">
+      <block type="controls_closeScreen" id="^T_BkRYccV/|o.s{X0~o"></block>
+    </statement>
+  </block>
+  <block type="component_event" id="Q.-bn]kx1f;9uXO.6/YG" x="-350" y="-550">
+    <mutation component_type="Form" is_generic="false" instance_name="JHistory" event_name="Initialize"></mutation>
+    <field name="COMPONENT_SELECTOR">JHistory</field>
+    <statement name="DO">
+      <block type="component_set_get" id="-`I)S$hA=PCc=?`FUWqG">
+        <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Firebase_Database1"></mutation>
+        <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+        <field name="PROP">ProjectBucket</field>
+        <value name="VALUE">
+          <block type="text_join" id="xj`#%|ziiB)j(mbXD`j3">
+            <mutation items="2"></mutation>
+            <value name="ADD0">
+              <block type="text" id="v#7iWRtAcYl[XYFaCOg(">
+                <field name="TEXT">VIP WORKERS/</field>
+              </block>
+            </value>
+            <value name="ADD1">
+              <block type="component_method" id="UD~h6r2s3)gT8PzE|`JW">
+                <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                <value name="ARG0">
+                  <block type="text" id="3Dl@^[K!eu-qAc=`uvLE">
+                    <field name="TEXT">NUMBER</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="text" id="2(Sn%rH-792;#I5)@:=}">
+                    <field name="TEXT"></field>
+                  </block>
+                </value>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id="oaZGZfxI!IT,jR`U9WnM">
+            <mutation component_type="FirebaseDB" method_name="GetTagList" is_generic="false" instance_name="Firebase_Database1"></mutation>
+            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="NlL)E/V[^.j5|KWEsT`w" x="-350" y="-350">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="TagList"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="lexical_variable_set" id="AYbuuk*,jiyCQ-.LbP,@">
+        <field name="VAR">global list</field>
+        <value name="VALUE">
+          <block type="lexical_variable_get" id="`O5KDOHjo^]@5yy{k*Ra">
+            <mutation>
+              <eventparam name="value"></eventparam>
+            </mutation>
+            <field name="VAR">value</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_forEach" id="n4P7~EP2XW3ZbVm)^5^s">
+            <field name="VAR">item</field>
+            <value name="LIST">
+              <block type="lexical_variable_get" id=";;auBTH6okX[bpYh@:sQ">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="lexical_variable_set" id="+Q[(6B?gk%MqnEP3Z@*?">
+                <field name="VAR">global switch</field>
+                <value name="VALUE">
+                  <block type="math_number" id="s@^@B2Y;(P2[QCed;S`b">
+                    <field name="NUM">1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_method" id="P2}7#lUHn1z+n6~p;*:`">
+                    <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                    <value name="ARG0">
+                      <block type="text_join" id="a.tFSt5H1|4hPI1Q0};v">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="lexical_variable_get" id="YdQs|o~i?y`PA;:/Y/_.">
+                            <field name="VAR">item</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="text" id="2x-O7]+^)6pVlGP6j%:.">
+                            <field name="TEXT">/DAILY EARNING</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="ARG1">
+                      <block type="text" id="~RfU,:D[UbZl@[;2*fWB">
+                        <field name="TEXT"></field>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="kb|62y8_)T%.r.~Z5-PD" x="490" y="-390">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="_w;FRhK{mNxUCb!Tw}Me">
+        <mutation elseif="3"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="3}f7jiTgAn|HuN5%0w5/">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="$^qdz/P?%,.=yWomVr3,">
+                <field name="VAR">global switch</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="k.Qr.?o=gMd.)3Hns`ll">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="lists_add_items" id="yi97g*4Q$AA4ONGw9;5S">
+            <mutation items="1"></mutation>
+            <value name="LIST">
+              <block type="lexical_variable_get" id="l`zuRX|q~1OS)DXH-7G;">
+                <field name="VAR">global d_Earning</field>
+              </block>
+            </value>
+            <value name="ITEM0">
+              <block type="lexical_variable_get" id="q(4N%=ak[ZSb~J}?|u05">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_if" id=")t4d|l)zlZ42`W9]jA3`">
+                <value name="IF0">
+                  <block type="logic_compare" id="$^}g#jxMU+7jfsBBZ/nH">
+                    <field name="OP">EQ</field>
+                    <value name="A">
+                      <block type="lists_length" id="Qy#+]Gps381t*OArQ{j6">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="!WsD4R1IPXVAX`w1SIhE">
+                            <field name="VAR">global d_Earning</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="lists_length" id="F;F9HhpMhVGj-RfvNtIo">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="0TURyJI!$1-NOGsJF~)+">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="lexical_variable_set" id="xqtUyi$8Mdz}`rVpiyb`">
+                    <field name="VAR">global switch</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="$d3Wm:uk~Gwq(A{_@004">
+                        <field name="NUM">2</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_forEach" id="]/^cwx$S(Cf1K@hEKJ#!">
+                        <field name="VAR">item</field>
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="U?:{e9L={b|d,KYo:eVL">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                        <statement name="DO">
+                          <block type="component_method" id="3vSCOU?3I(Dn#H%)8^CT">
+                            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                            <value name="ARG0">
+                              <block type="text_join" id="ekzCaWzGSz|(Uu#/mb@+">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="lexical_variable_get" id="JZNHI,8;5.D@o)`7gGzu">
+                                    <field name="VAR">item</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="text" id="21:Urw;/X%l?t-0JJVa+">
+                                    <field name="TEXT">/TOTAL EARNING</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="ARG1">
+                              <block type="text" id="1y@6NHNlJsG[G}9-3(xN">
+                                <field name="TEXT"></field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <value name="IF1">
+          <block type="logic_compare" id="Qu=-QPsTLp[S/^.,}rO{">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="LQk}$_~p%TVj;GVk|3yn">
+                <field name="VAR">global switch</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="%iZ}5iy~Q[$g1Uo$s13X">
+                <field name="NUM">2</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO1">
+          <block type="lists_add_items" id="$.VeB.},413U+:va.@.f">
+            <mutation items="1"></mutation>
+            <value name="LIST">
+              <block type="lexical_variable_get" id="]ElV5g#k|Y@C;X;)!Z_d">
+                <field name="VAR">global t_Earnings</field>
+              </block>
+            </value>
+            <value name="ITEM0">
+              <block type="lexical_variable_get" id="mWOy__CZz(G?S`-`7Pne">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_if" id="lpMH{?Er0G^CuqOtWn}!">
+                <value name="IF0">
+                  <block type="logic_compare" id="vCYOunb51t.w5a;;4^t#">
+                    <field name="OP">EQ</field>
+                    <value name="A">
+                      <block type="lists_length" id="k-^Qu-o,fH,TBMBEL[61">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="d0p)I:}8p^we{:X~N7iN">
+                            <field name="VAR">global t_Earnings</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="lists_length" id="/0Abs.dxC9C6n3FpuQ5Q">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="3i27kvg,H`6?^C$Ez-8g">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="lexical_variable_set" id="WR{?SMpvqeX?O$t`y2s6">
+                    <field name="VAR">global switch</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="k0f@cm2q*KT=rhE^Q*+$">
+                        <field name="NUM">3</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_forEach" id=")i=Q2Gl%l4PhHiU`aX|6">
+                        <field name="VAR">item</field>
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="H@Gp]Zs3y,vhHsM39NIP">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                        <statement name="DO">
+                          <block type="component_method" id="3_fQ+QEMphg]RKnVt;i,">
+                            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                            <value name="ARG0">
+                              <block type="text_join" id="NHuu9]EoP/d66TboiC_(">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="lexical_variable_get" id="2(l;ITcH|Srk;_h/0-^:">
+                                    <field name="VAR">item</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="text" id="@A[7~l[|=H6c_,HH=W/5">
+                                    <field name="TEXT">/DURATION</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="ARG1">
+                              <block type="text" id="=1lVmEA2|(QS/K]T)G%!">
+                                <field name="TEXT"></field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <value name="IF2">
+          <block type="logic_compare" id="xvrY5`S@Kn5KiW#d)}@I">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="Guj$UHGV3TBxbz_6rYe(">
+                <field name="VAR">global switch</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="S@S-Ze^`}tlkv@_2X.8X">
+                <field name="NUM">3</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO2">
+          <block type="lists_add_items" id="NCwK/8`g|X?:!61-+=@*">
+            <mutation items="1"></mutation>
+            <value name="LIST">
+              <block type="lexical_variable_get" id="I+~{TbFBCPPmT)m6POR7">
+                <field name="VAR">global Duration</field>
+              </block>
+            </value>
+            <value name="ITEM0">
+              <block type="lexical_variable_get" id=".m/n5tBp]kkDfCMgEK^G">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_if" id="dLH;?EoW[Ie!9R*6oZ^Z">
+                <value name="IF0">
+                  <block type="logic_compare" id="]+cCGMh~]t%tR-T,e8:P">
+                    <field name="OP">EQ</field>
+                    <value name="A">
+                      <block type="lists_length" id="{Kn@/-3`9]o%]j5JAup$">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="bJTxoJEQ}b4pg)v(be?A">
+                            <field name="VAR">global Duration</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="lists_length" id="|?kbQ(-0tem-?zLnCFT4">
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="NUc?hs*O9r%h$##sS4IF">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="lexical_variable_set" id="pT}s4=q[C400V!OGvX02">
+                    <field name="VAR">global switch</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="h{CqI(;8?,ZVV:ASR!4|">
+                        <field name="NUM">4</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_forEach" id="09D[~Z:mcGTK)bXSX*aL">
+                        <field name="VAR">item</field>
+                        <value name="LIST">
+                          <block type="lexical_variable_get" id="-Xt8tzs^U5l[e+5Vn,*n">
+                            <field name="VAR">global list</field>
+                          </block>
+                        </value>
+                        <statement name="DO">
+                          <block type="component_method" id="Nx;---E+JtXx,(qA^U(m">
+                            <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                            <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                            <value name="ARG0">
+                              <block type="text_join" id="9)*[^{9Zi@oSb?;aoiR~">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="lexical_variable_get" id="2HD9@-2`)u@Reuu82on4">
+                                    <field name="VAR">item</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="text" id="IxIc8I6^s_6}*3s|PL(A">
+                                    <field name="TEXT">/STATUS</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="ARG1">
+                              <block type="text" id="WU?vT_xe?u5P6C3m6*_)">
+                                <field name="TEXT"></field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <value name="IF3">
+          <block type="logic_compare" id="5|EWz6|RvEd~e55SXLDR">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="_6,fBR[6~HE%0y[`p_i`">
+                <field name="VAR">global switch</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="Hj+l!m+yn{1|aj9jIAN`">
+                <field name="NUM">4</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO3">
+          <block type="lists_add_items" id="slaQe^U_$$!!V1oP@i$-">
+            <mutation items="1"></mutation>
+            <value name="LIST">
+              <block type="lexical_variable_get" id="{072CjBjF|[Xvo!F:To,">
+                <field name="VAR">global status</field>
+              </block>
+            </value>
+            <value name="ITEM0">
+              <block type="lexical_variable_get" id="gQ)eR{B7(s=%^wS,}$Hs">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <next>
+              <block type="component_set_get" id="z!eO}(ZTJL2+NtrhZ]WW">
+                <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+                <field name="COMPONENT_SELECTOR">Clock1</field>
+                <field name="PROP">TimerEnabled</field>
+                <value name="VALUE">
+                  <block type="logic_boolean" id="f{/gN-koU99g@!IczJ8Z">
+                    <field name="BOOL">TRUE</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="E,+xC5MpxI0HNLBv(#sO" x="-650" y="-50">
+    <mutation component_type="Clock" is_generic="false" instance_name="Clock1" event_name="Timer"></mutation>
+    <field name="COMPONENT_SELECTOR">Clock1</field>
+    <statement name="DO">
+      <block type="component_set_get" id="a7z_#XU^(U[V!2p#E4.)">
+        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+        <field name="COMPONENT_SELECTOR">Clock1</field>
+        <field name="PROP">TimerEnabled</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="8p(Q{ppIs?;+r`IH8v1M">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_forRange" id="kS|7aj|Jdm=v6LbrDDp)">
+            <field name="VAR">number</field>
+            <value name="START">
+              <block type="math_number" id="V9eLtGnmwOLgGS3:M{jh">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <value name="END">
+              <block type="lists_length" id="2Rgvjy9H!k5[V{J9JseP">
+                <value name="LIST">
+                  <block type="lexical_variable_get" id="sk2_oQ#xk7EqXlhE;C5y">
+                    <field name="VAR">global list</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <value name="STEP">
+              <block type="math_number" id="GqKZIV*maUN$n7SA*L[=">
+                <field name="NUM">1</field>
+              </block>
+            </value>
+            <statement name="DO">
+              <block type="component_method" id="a1@_9CTT;dQ{bcpSa~Bl">
+                <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                <value name="ARG0">
+                  <block type="component_component_block" id="%GmK]T=3gS}Bfs_2sX+{">
+                    <mutation component_type="VerticalScrollArrangement" instance_name="Vertical_Scroll_Arrangement1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Vertical_Scroll_Arrangement1</field>
+                  </block>
+                </value>
+                <value name="ARG1">
+                  <block type="component_component_block" id="X`O9VqV=0r@85K#[R24^">
+                    <mutation component_type="MakeroidCardView" instance_name="Card_View1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Card_View1</field>
+                  </block>
+                </value>
+                <value name="ARG2">
+                  <block type="text_join" id="$,*6=h]jp66p)Q.@O8s:">
+                    <mutation items="2"></mutation>
+                    <value name="ADD0">
+                      <block type="text" id="1I#ZYP.qPby5z%j#=8xz">
+                        <field name="TEXT">CARD</field>
+                      </block>
+                    </value>
+                    <value name="ADD1">
+                      <block type="lexical_variable_get" id=".8$$lFh66KLTmlY3hQz-">
+                        <field name="VAR">number</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_method" id="~c9WQT;t+SsS#`?DxQ*e">
+                    <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                    <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                    <value name="ARG0">
+                      <block type="component_method" id="a!VN)_zupAerTP%}lfr:">
+                        <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                        <value name="ARG0">
+                          <block type="text_join" id="Nk$#8.[2tA/E~ci(W8c:">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="2DSjf`yyYMldLwxkwDuU">
+                                <field name="TEXT">CARD</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="lexical_variable_get" id="tL!Uy^?JgofRgN.$wKNQ">
+                                <field name="VAR">number</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <value name="ARG1">
+                      <block type="dictionaries_create_with" id="qLE{HXNP3b4,dZA8OSjj">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="pair" id="SA6V4@e}Jo|*4n$8kNX$">
+                            <value name="KEY">
+                              <block type="text" id="qPoh[kj{k3sNY,aO$oKy">
+                                <field name="TEXT">Corner Radius</field>
+                              </block>
+                            </value>
+                            <value name="VALUE">
+                              <block type="text" id=".ZD4@K.n~l6UEnEJ{5U1">
+                                <field name="TEXT">10</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="pair" id="Yznw@q4uo;d;6@6DD7$D">
+                            <value name="KEY">
+                              <block type="text" id="Gcl.dE`{AdaOXeHu[U;h" collapsed="true">
+                                <field name="TEXT">Width</field>
+                              </block>
+                            </value>
+                            <value name="VALUE">
+                              <block type="text" id="J$=%1~F+XjclRXZ[^O9b">
+                                <field name="TEXT">-2</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="component_method" id="3?kpSg7`qv)+NKU)tdQE">
+                        <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                        <value name="ARG0">
+                          <block type="component_method" id="PhIEvn[dSS1qys,9?F?N">
+                            <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                            <value name="ARG0">
+                              <block type="text_join" id="1uT.X_lcUD2Cx[VqRXB-">
+                                <mutation items="2"></mutation>
+                                <value name="ADD0">
+                                  <block type="text" id="fW!(/b-N#60k:?H#_m|#">
+                                    <field name="TEXT">CARD</field>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="lexical_variable_get" id="|(ckR,0m[RB:ibMGo;-?">
+                                    <field name="VAR">number</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <value name="ARG1">
+                          <block type="component_component_block" id="R7K7QTJ?8S8+.dEW*1w|">
+                            <mutation component_type="Label" instance_name="Label4"></mutation>
+                            <field name="COMPONENT_SELECTOR">Label4</field>
+                          </block>
+                        </value>
+                        <value name="ARG2">
+                          <block type="text_join" id="gRyjX{lo6Mz1M2Z_$y){">
+                            <mutation items="2"></mutation>
+                            <value name="ADD0">
+                              <block type="text" id="._Ob%6UnPnSIR-]Qzh9u">
+                                <field name="TEXT">Lvl</field>
+                              </block>
+                            </value>
+                            <value name="ADD1">
+                              <block type="lexical_variable_get" id="j=Ih]S[?5Ig,8}ASJ]xW">
+                                <field name="VAR">number</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="component_method" id="dc8+-$e(yj$2-5Xr.AVT">
+                            <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                            <value name="ARG0">
+                              <block type="component_method" id="auVZf*ViTrlSw|$[yi9G">
+                                <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                <value name="ARG0">
+                                  <block type="text_join" id="Z[UsA]0AG;H(uun1`FlL">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="[@HJQ:zaBF6G9LbG+kGI">
+                                        <field name="TEXT">Lvl</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="lexical_variable_get" id="d[KSq*$L4zvHv9,mflw6">
+                                        <field name="VAR">number</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="ARG1">
+                              <block type="dictionaries_create_with" id="hfOZg1mPi$#dTt-a2v~M">
+                                <mutation items="3"></mutation>
+                                <value name="ADD0">
+                                  <block type="pair" id="|g|TK(@3YuDv^F+uZ`xa">
+                                    <value name="KEY">
+                                      <block type="text" id="64]!rl~cxo^I%iUQ6/Lb">
+                                        <field name="TEXT">Font Size</field>
+                                      </block>
+                                    </value>
+                                    <value name="VALUE">
+                                      <block type="text" id="U%q$@2)S/}jW2QR,H7-c">
+                                        <field name="TEXT">30</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ADD1">
+                                  <block type="pair" id="1:f*mn$0qxu(DeojJzV-">
+                                    <value name="KEY">
+                                      <block type="text" id="aeS-l*6ykI6;`#!4457V">
+                                        <field name="TEXT">Font Typeface Import</field>
+                                      </block>
+                                    </value>
+                                    <value name="VALUE">
+                                      <block type="text" id="Sbog?0J4Hq_ku,OfhQKt">
+                                        <field name="TEXT">Blogger_Sans-Bold.otf</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ADD2">
+                                  <block type="pair" id="pNk`8@sh2YG~iNg}#hF7">
+                                    <value name="KEY">
+                                      <block type="text" id="P8NOQ1bhZNT[t^T#:kj3">
+                                        <field name="TEXT">Text</field>
+                                      </block>
+                                    </value>
+                                    <value name="VALUE">
+                                      <block type="lists_select_item" id="g},Lmd`pHfoDtvCTW*m]">
+                                        <value name="LIST">
+                                          <block type="lexical_variable_get" id=";32qd^$Y{;){jth`?QhT">
+                                            <field name="VAR">global list</field>
+                                          </block>
+                                        </value>
+                                        <value name="NUM">
+                                          <block type="lexical_variable_get" id="X^GS~7TXukGzzcufUnpf">
+                                            <field name="VAR">number</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="component_method" id="ana+oN]m[4#h|6AxNYDf">
+                                <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                <value name="ARG0">
+                                  <block type="component_method" id="|Sh_p+FsBYOpI-%)ovu9">
+                                    <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                    <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                    <value name="ARG0">
+                                      <block type="text_join" id="M.q#zp%2BvsQXntIPOy3">
+                                        <mutation items="2"></mutation>
+                                        <value name="ADD0">
+                                          <block type="text" id="W$E%v,RSmt#p!Rx1q/(v">
+                                            <field name="TEXT">CARD</field>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="lexical_variable_get" id="-#_sHWW1*,KxtNb~x#E0">
+                                            <field name="VAR">number</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <value name="ARG1">
+                                  <block type="component_component_block" id="?W2~ym^DX+3|jM`0Bet)">
+                                    <mutation component_type="Label" instance_name="Label5"></mutation>
+                                    <field name="COMPONENT_SELECTOR">Label5</field>
+                                  </block>
+                                </value>
+                                <value name="ARG2">
+                                  <block type="text_join" id="`+3+{f6R-[.h.tJ|s9$!">
+                                    <mutation items="2"></mutation>
+                                    <value name="ADD0">
+                                      <block type="text" id="RZfx7/a?:MA]C5${C#9H">
+                                        <field name="TEXT">Lv</field>
+                                      </block>
+                                    </value>
+                                    <value name="ADD1">
+                                      <block type="lexical_variable_get" id="!@#n%MbRD%~Ro6?|J*H-">
+                                        <field name="VAR">number</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="component_method" id="XirYN%~-N*4cC9M^PjDx">
+                                    <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                    <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                    <value name="ARG0">
+                                      <block type="component_method" id="sdc/h/Wb_p%)=KKdq7Y2">
+                                        <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                        <value name="ARG0">
+                                          <block type="text_join" id="w!Vv(}9m5sLe6vb6B-{U">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="qy)J|B5vn9)3JYgSr-m{">
+                                                <field name="TEXT">Lv</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="lexical_variable_get" id="L/Qv;K9h4m#DerB9j@u?">
+                                                <field name="VAR">number</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="ARG1">
+                                      <block type="dictionaries_create_with" id="rj8sK?ge%!aEgX9v7nWp">
+                                        <mutation items="3"></mutation>
+                                        <value name="ADD0">
+                                          <block type="pair" id="K6*`h1!%W(-bbIBN@rFM">
+                                            <value name="KEY">
+                                              <block type="text" id="S=-7)mqgiZiSZ3!;rXZN">
+                                                <field name="TEXT">Font Size</field>
+                                              </block>
+                                            </value>
+                                            <value name="VALUE">
+                                              <block type="text" id="}:{2AkP%;5dL7Y)JW!vy">
+                                                <field name="TEXT">14</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="ADD1">
+                                          <block type="pair" id="eg#tgfp_k=qTo86myZr9">
+                                            <value name="KEY">
+                                              <block type="text" id="akC]O]XMla%wldb6m$|C">
+                                                <field name="TEXT">Font Typeface Import</field>
+                                              </block>
+                                            </value>
+                                            <value name="VALUE">
+                                              <block type="text" id="]hKAt3siQgiIt2}R4Tfh">
+                                                <field name="TEXT">Blogger_Sans-Bold.otf</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="ADD2">
+                                          <block type="pair" id="5@!PreVntE#1Uv9nNYvs">
+                                            <value name="KEY">
+                                              <block type="text" id="5Oar/u;zs;]mw?l+|jJr">
+                                                <field name="TEXT">Text</field>
+                                              </block>
+                                            </value>
+                                            <value name="VALUE">
+                                              <block type="text_join" id="1|PAdq{DQBPo2AP^$4C}">
+                                                <mutation items="2"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="ryMPSbcl!jWqXst.d8km">
+                                                    <field name="TEXT">DAILY EARNING BDT. </field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="lists_select_item" id="nt2e5=G_stxj.uieAN$J">
+                                                    <value name="LIST">
+                                                      <block type="lexical_variable_get" id="/LfXJ,2dL/{tqXeaUZbo">
+                                                        <field name="VAR">global d_Earning</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="NUM">
+                                                      <block type="lexical_variable_get" id="{9?z?h@[m*2.vCBur=@~">
+                                                        <field name="VAR">number</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="component_method" id="Wi*Ow#HgEEkd2~#!j_RE">
+                                        <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                        <value name="ARG0">
+                                          <block type="component_method" id="ERB}Ed5n8bnACLn%9f,U">
+                                            <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                            <value name="ARG0">
+                                              <block type="text_join" id="zpFhd|}e2bm[-+!qn;a8">
+                                                <mutation items="2"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="text" id="V[-F9!iU2;Sx$vd@C3Y$">
+                                                    <field name="TEXT">CARD</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="lexical_variable_get" id="f~1jZTdo8w;OiXLxB5N2">
+                                                    <field name="VAR">number</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="ARG1">
+                                          <block type="component_component_block" id="w`!F6FA*DD}h#py@dI6}">
+                                            <mutation component_type="Label" instance_name="Label6"></mutation>
+                                            <field name="COMPONENT_SELECTOR">Label6</field>
+                                          </block>
+                                        </value>
+                                        <value name="ARG2">
+                                          <block type="text_join" id="C}%o.k^]ZeAhju(?rn41">
+                                            <mutation items="2"></mutation>
+                                            <value name="ADD0">
+                                              <block type="text" id="nmGhp0`?`{iKxKKXu2^d">
+                                                <field name="TEXT">Lvll</field>
+                                              </block>
+                                            </value>
+                                            <value name="ADD1">
+                                              <block type="lexical_variable_get" id="VooB$-0_YN#v2nnri5@#">
+                                                <field name="VAR">number</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="component_method" id="w6j7CxhjRo.`ZFxT68)e">
+                                            <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                            <value name="ARG0">
+                                              <block type="component_method" id="Jb[x#|PaW:r599++UhH4">
+                                                <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                <value name="ARG0">
+                                                  <block type="text_join" id="v!Z(U$($9hy~-FjQdO`}">
+                                                    <mutation items="2"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="text" id="s{@|]SL36(0[A3_}c0ko">
+                                                        <field name="TEXT">Lvll</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD1">
+                                                      <block type="lexical_variable_get" id="7CrN?X7M_w!Frasnrze7">
+                                                        <field name="VAR">number</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="ARG1">
+                                              <block type="dictionaries_create_with" id="gc##nVzxPpxn)e-+7ja|">
+                                                <mutation items="3"></mutation>
+                                                <value name="ADD0">
+                                                  <block type="pair" id="3dl4jA]L{Y66^_li/,N@">
+                                                    <value name="KEY">
+                                                      <block type="text" id="$l0*#~$z}RHo5JIK@X|1">
+                                                        <field name="TEXT">Font Size</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="VALUE">
+                                                      <block type="text" id="m]pD*xzk!sbnJ/sd-nb6">
+                                                        <field name="TEXT">14</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD1">
+                                                  <block type="pair" id=";hf}XpK!McC|:drp9hG~">
+                                                    <value name="KEY">
+                                                      <block type="text" id="+,O:XPpEKSr=0zv+FW2n">
+                                                        <field name="TEXT">Font Typeface Import</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="VALUE">
+                                                      <block type="text" id="tz#ko~0+f/Kc}-)T/YRb">
+                                                        <field name="TEXT">Blogger_Sans-Bold.otf</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="ADD2">
+                                                  <block type="pair" id="tw2%z}(GOOGHA!J3#77q">
+                                                    <value name="KEY">
+                                                      <block type="text" id="v=]S08vHa)LEY!m4#c$a">
+                                                        <field name="TEXT">Text</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="VALUE">
+                                                      <block type="text_join" id="G@h7BXrt%#e%(^{(#EoS">
+                                                        <mutation items="3"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id="VzI[[FNA%3OT}h!;SJ,#">
+                                                            <field name="TEXT">EARNING DURATION </field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="lists_select_item" id=":Rm%{yN)O#Wk)?ej*e=r">
+                                                            <value name="LIST">
+                                                              <block type="lexical_variable_get" id="JK~PSuf~=7O$$L6pY{I0">
+                                                                <field name="VAR">global Duration</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="NUM">
+                                                              <block type="lexical_variable_get" id="c!iZv$4WXR1H#J_SH_7(">
+                                                                <field name="VAR">number</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD2">
+                                                          <block type="text" id="}bX08vnXT`#19jMV@-F#">
+                                                            <field name="TEXT"> DAYS</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="component_method" id="=_8N[1XVGb`@YY%-N:rO">
+                                                <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                <value name="ARG0">
+                                                  <block type="component_method" id="dPv:6;[tdU;qKDTYVt|#">
+                                                    <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                    <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                    <value name="ARG0">
+                                                      <block type="text_join" id="rUXXY/a{}]0xyt6DlJ/O">
+                                                        <mutation items="2"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="text" id=")0WH0M/Ag7?{]P^oXVkj">
+                                                            <field name="TEXT">CARD</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="lexical_variable_get" id="9.a^o!+_KLo*kvPQJUVV">
+                                                            <field name="VAR">number</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <value name="ARG1">
+                                                  <block type="component_component_block" id="bIbo9$7E)r}?4Q/YD!{G">
+                                                    <mutation component_type="Label" instance_name="Label7"></mutation>
+                                                    <field name="COMPONENT_SELECTOR">Label7</field>
+                                                  </block>
+                                                </value>
+                                                <value name="ARG2">
+                                                  <block type="text_join" id="edM$.P$Cc4jM?dNKbneh">
+                                                    <mutation items="2"></mutation>
+                                                    <value name="ADD0">
+                                                      <block type="text" id="-n7U2azz*J+EZM=a+Y0`">
+                                                        <field name="TEXT">LV</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ADD1">
+                                                      <block type="lexical_variable_get" id="$}?ZmF[rFHwE}`$SYU;J">
+                                                        <field name="VAR">number</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="component_method" id="hffxfkEML9rx!W#x^x{b">
+                                                    <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                    <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                    <value name="ARG0">
+                                                      <block type="component_method" id="imPz$jz.Ib/:[YIUdr#q">
+                                                        <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                        <value name="ARG0">
+                                                          <block type="text_join" id="S;0;o)zix3]6yx^zyE}E">
+                                                            <mutation items="2"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="text" id="axj:6Y1_B6htA$ZQS^oK" collapsed="true">
+                                                                <field name="TEXT">LV</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD1">
+                                                              <block type="lexical_variable_get" id="/VuBBr/OPcUR/FAwOA)+">
+                                                                <field name="VAR">number</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="ARG1">
+                                                      <block type="dictionaries_create_with" id="6}M4k8$]3=rUGD(GAwUq">
+                                                        <mutation items="3"></mutation>
+                                                        <value name="ADD0">
+                                                          <block type="pair" id="_wJd1l0^6;iw]9~6)j9a">
+                                                            <value name="KEY">
+                                                              <block type="text" id="W`IF879dGfYa3?6#~:ND">
+                                                                <field name="TEXT">Font Size</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="VALUE">
+                                                              <block type="text" id="B{5zRJ5/qW]3pinVghkj">
+                                                                <field name="TEXT">14</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD1">
+                                                          <block type="pair" id="8t7))N{+U%%mI|-GnRzr">
+                                                            <value name="KEY">
+                                                              <block type="text" id="l9E=q1GMK^a+=JJAgnC7">
+                                                                <field name="TEXT">Font Typeface Import</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="VALUE">
+                                                              <block type="text" id="BJio}SRS2^q;3l56$hJR">
+                                                                <field name="TEXT">Blogger_Sans-Bold.otf</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ADD2">
+                                                          <block type="pair" id="W0he,`oovAhrxOz8Ga-N">
+                                                            <value name="KEY">
+                                                              <block type="text" id="NE+[k@Q?l/rM$,CeIYQ=">
+                                                                <field name="TEXT">Text</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="VALUE">
+                                                              <block type="text_join" id="k3(cU,|WA@8`uHI:So0.">
+                                                                <mutation items="2"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="text" id="|mYe!j$VPAYdjQNTMXN:">
+                                                                    <field name="TEXT">TOTAL ESTIMATED EARNING BDT. </field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="lists_select_item" id="JMRL;2vsNq#zJX{Ihy_}">
+                                                                    <value name="LIST">
+                                                                      <block type="lexical_variable_get" id="7MDx,n]7*JtNk=h3Q,9b">
+                                                                        <field name="VAR">global t_Earnings</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="NUM">
+                                                                      <block type="lexical_variable_get" id="ZmLU/#PF-^T~,ac)JVUz">
+                                                                        <field name="VAR">number</field>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="component_method" id="Qva(~=ml!E7s5#]x0xGy">
+                                                        <mutation component_type="DynamicComponents" method_name="Create" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                        <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                        <value name="ARG0">
+                                                          <block type="component_method" id="^axh3y.+bOB+!5A4ue0-">
+                                                            <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                            <value name="ARG0">
+                                                              <block type="text_join" id="Nv!o8fJ%(W*,q;4C!9.[">
+                                                                <mutation items="2"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="text" id="Pgp0mm:;Ghr;%FmdwFwY">
+                                                                    <field name="TEXT">CARD</field>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="lexical_variable_get" id="Sz4C(.A1%`5tuN?;.@OF">
+                                                                    <field name="VAR">number</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ARG1">
+                                                          <block type="component_component_block" id="{h/|wjU((.Q{mW07oK~^">
+                                                            <mutation component_type="Label" instance_name="Label8"></mutation>
+                                                            <field name="COMPONENT_SELECTOR">Label8</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="ARG2">
+                                                          <block type="text_join" id="q+I+c|U^iA}**+_`A*4N">
+                                                            <mutation items="2"></mutation>
+                                                            <value name="ADD0">
+                                                              <block type="text" id="#CZuTi|{(+)d4/1MDfEp" collapsed="true">
+                                                                <field name="TEXT">LVV</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ADD1">
+                                                              <block type="lexical_variable_get" id="DUbvw+E95`$8fi70wmVv">
+                                                                <field name="VAR">number</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="component_method" id=";jJcUiwkZ,5R7:XFH[a+">
+                                                            <mutation component_type="DynamicComponents" method_name="SetProperties" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                            <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                            <value name="ARG0">
+                                                              <block type="component_method" id="ZuTJefmx?B=,b-PLRC/a">
+                                                                <mutation component_type="DynamicComponents" method_name="GetComponent" is_generic="false" instance_name="DynamicComponents1"></mutation>
+                                                                <field name="COMPONENT_SELECTOR">DynamicComponents1</field>
+                                                                <value name="ARG0">
+                                                                  <block type="text_join" id="@fzIa0Aia#9Ki8Nv(`aP">
+                                                                    <mutation items="2"></mutation>
+                                                                    <value name="ADD0">
+                                                                      <block type="text" id="gu9q*7L$X8/Wy[T)s*dn">
+                                                                        <field name="TEXT">LVV</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="ADD1">
+                                                                      <block type="lexical_variable_get" id="vh!!_[!6`|WfTgj]Y;+g">
+                                                                        <field name="VAR">number</field>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                            <value name="ARG1">
+                                                              <block type="dictionaries_create_with" id="I$)^1eD]-,Z#c`,jKhVw">
+                                                                <mutation items="3"></mutation>
+                                                                <value name="ADD0">
+                                                                  <block type="pair" id="9K_l#Dhy]:FK4wz*FJKo">
+                                                                    <value name="KEY">
+                                                                      <block type="text" id="PzAOR#e1=0(c/?eP;Q=7">
+                                                                        <field name="TEXT">Font Size</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="VALUE">
+                                                                      <block type="text" id="ogH~-8#W3[)?OpeB=MFi">
+                                                                        <field name="TEXT">14</field>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD1">
+                                                                  <block type="pair" id="13J`TZ[qjp^dg97$S|5e">
+                                                                    <value name="KEY">
+                                                                      <block type="text" id="S1lTyNG|Y4=F3Pf6ktCD">
+                                                                        <field name="TEXT">Font Typeface Import</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="VALUE">
+                                                                      <block type="text" id="WEEX-cZGUkKX/I=3(gjN">
+                                                                        <field name="TEXT">Blogger_Sans-Bold.otf</field>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                                <value name="ADD2">
+                                                                  <block type="pair" id="L)|-8}1[KXvg_J9ugyhq">
+                                                                    <value name="KEY">
+                                                                      <block type="text" id="mG?DInWi3SJis=/Znjgt">
+                                                                        <field name="TEXT">Text</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <value name="VALUE">
+                                                                      <block type="text_join" id="d()P#NCiazErGc$rRCwF">
+                                                                        <mutation items="2"></mutation>
+                                                                        <value name="ADD0">
+                                                                          <block type="text" id="NRX(X?dwo!O}!t2/:}DA">
+                                                                            <field name="TEXT">PLAN STATUS :- </field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <value name="ADD1">
+                                                                          <block type="lists_select_item" id="x*gxpG_0#SoGKe*?]_$5">
+                                                                            <value name="LIST">
+                                                                              <block type="lexical_variable_get" id="%w/?u*cj*0o+OlIpd37m">
+                                                                                <field name="VAR">global status</field>
+                                                                              </block>
+                                                                            </value>
+                                                                            <value name="NUM">
+                                                                              <block type="lexical_variable_get" id="K-]#Q/[Hk4{Jw{,?`,CZ">
+                                                                                <field name="VAR">number</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </value>
+                                                                      </block>
+                                                                    </value>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="global_declaration" id="xBZhA!e:+srgDmi2LH6M" x="1010" y="250">
+    <field name="NAME">status</field>
+    <value name="VALUE">
+      <block type="lists_create_with" id="Sd9Wu)Nn+`h9XqkNzZ*X">
+        <mutation items="0"></mutation>
+      </block>
+    </value>
+  </block>
+  <yacodeblocks ya-version="242" language-version="34"></yacodeblocks>
+</xml>

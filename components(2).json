@@ -1,0 +1,222 @@
+[{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2019-01-21T18:18:17+0530",
+ "nonVisible": "true",
+ "iconName": "https://res.cloudinary.com/dluhwmiwm/image/upload/v1545063005/ic.png",
+ "methods": [],
+ "blockProperties": [
+  {
+   "rw": "write-only",
+   "deprecated": "false",
+   "name": "Account_ID",
+   "description": "",
+   "type": "text"
+  },
+  {
+   "rw": "write-only",
+   "deprecated": "false",
+   "name": "App_ID",
+   "description": "",
+   "type": "text"
+  }
+ ],
+ "helpUrl": "",
+ "type": "yt.DeepHost.StartApp.StartApp",
+ "androidMinSdk": 7,
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "StartApp",
+ "helpString": "<p>DeepHost StarApp - Ads Network Extension<br><br> <a href = \"https://www.youtube.com/c/DeepHost\" target = \"_blank\">Youtube Channel Link<\/a> <\/a><br> PDF Viewer File Open Form Download Folder Only<\/p>",
+ "properties": [],
+ "events": []
+},{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2019-01-21T18:18:17+0530",
+ "nonVisible": "true",
+ "iconName": "https://res.cloudinary.com/dluhwmiwm/image/upload/v1545063005/ic.png",
+ "methods": [
+  {
+   "deprecated": "false",
+   "name": "Load_Ad",
+   "description": "Method for Load_Ad",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "Show_Interstitial_Ads",
+   "description": "Method for Show_Interstitial_Ads",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onBackPressed",
+   "description": "Method for onBackPressed",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onPause",
+   "description": "Method for onPause",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onResume",
+   "description": "Method for onResume",
+   "params": []
+  }
+ ],
+ "blockProperties": [{
+  "rw": "write-only",
+  "deprecated": "false",
+  "name": "Personalized_Ads",
+  "description": "",
+  "type": "boolean"
+ }],
+ "helpUrl": "",
+ "type": "yt.DeepHost.StartApp.StartApp_Interstitial",
+ "androidMinSdk": 7,
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "StartApp_Interstitial",
+ "helpString": "<p>DeepHost StarApp - Ads Network Extension<br><br> <a href = \"https://www.youtube.com/c/DeepHost\" target = \"_blank\">Youtube Channel Link<\/a> <\/a><br> PDF Viewer File Open Form Download Folder Only<\/p>",
+ "properties": [],
+ "events": [
+  {
+   "deprecated": "false",
+   "name": "adClicked",
+   "description": "Event for adClicked",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "adDisplayed",
+   "description": "Event for adDisplayed",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "adHidden",
+   "description": "Event for adHidden",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "adNotDisplayed",
+   "description": "Event for adNotDisplayed",
+   "params": []
+  }
+ ]
+},{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2019-01-21T18:18:17+0530",
+ "nonVisible": "true",
+ "iconName": "https://res.cloudinary.com/dluhwmiwm/image/upload/v1545063005/ic.png",
+ "methods": [
+  {
+   "deprecated": "false",
+   "name": "Load_OfferWall",
+   "description": "Method for Load_OfferWall",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "Show_OfferWall",
+   "description": "Method for Show_OfferWall",
+   "params": []
+  }
+ ],
+ "blockProperties": [{
+  "rw": "write-only",
+  "deprecated": "false",
+  "name": "Personalized_Ads",
+  "description": "",
+  "type": "boolean"
+ }],
+ "helpUrl": "",
+ "type": "yt.DeepHost.StartApp.StartApp_OfferWall",
+ "androidMinSdk": 7,
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "StartApp_OfferWall",
+ "helpString": "<p>DeepHost StarApp - Ads Network Extension<br><br> <a href = \"https://www.youtube.com/c/DeepHost\" target = \"_blank\">Youtube Channel Link<\/a> <\/a><br> PDF Viewer File Open Form Download Folder Only<\/p>",
+ "properties": [],
+ "events": [
+  {
+   "deprecated": "false",
+   "name": "onFailedToReceiveAd",
+   "description": "Event for onFailedToReceiveAd",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onReceiveAd",
+   "description": "Event for onReceiveAd",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onVideoCompleted",
+   "description": "Event for onVideoCompleted",
+   "params": []
+  }
+ ]
+},{
+ "categoryString": "EXTENSION",
+ "dateBuilt": "2019-01-21T18:18:17+0530",
+ "nonVisible": "true",
+ "iconName": "https://res.cloudinary.com/dluhwmiwm/image/upload/v1545063005/ic.png",
+ "methods": [
+  {
+   "deprecated": "false",
+   "name": "Load_RewardedVideo",
+   "description": "Method for Load_RewardedVideo",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "Show_RewardedVideo",
+   "description": "Method for Show_RewardedVideo",
+   "params": []
+  }
+ ],
+ "blockProperties": [{
+  "rw": "write-only",
+  "deprecated": "false",
+  "name": "Personalized_Ads",
+  "description": "",
+  "type": "boolean"
+ }],
+ "helpUrl": "",
+ "type": "yt.DeepHost.StartApp.StartApp_RewardedVideo",
+ "androidMinSdk": 7,
+ "version": "1",
+ "external": "true",
+ "showOnPalette": "true",
+ "name": "StartApp_RewardedVideo",
+ "helpString": "<p>DeepHost StarApp - Ads Network Extension<br><br> <a href = \"https://www.youtube.com/c/DeepHost\" target = \"_blank\">Youtube Channel Link<\/a> <\/a><br> PDF Viewer File Open Form Download Folder Only<\/p>",
+ "properties": [],
+ "events": [
+  {
+   "deprecated": "false",
+   "name": "onFailedToReceiveAd",
+   "description": "Event for onFailedToReceiveAd",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onReceiveAd",
+   "description": "Event for onReceiveAd",
+   "params": []
+  },
+  {
+   "deprecated": "false",
+   "name": "onVideoCompleted",
+   "description": "Event for onVideoCompleted",
+   "params": []
+  }
+ ]
+}]

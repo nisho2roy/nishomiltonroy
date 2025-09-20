@@ -1,0 +1,410 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="component_event" id="par]9E*IN`LnN*/v$T:s" x="-1230" y="-1250">
+    <mutation component_type="Network" is_generic="false" instance_name="Network1" event_name="OnDisconnect"></mutation>
+    <field name="COMPONENT_SELECTOR">Network1</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="4E9^Jcrbbz2!v*zc;Rfv">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="syRIg^9):FxLlfJg`#Ef">
+            <field name="SCREEN">Import45147C</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="8Lf,hTVF$4%_=hl(W,dx" x="-350" y="-1210">
+    <mutation component_type="Label" is_generic="false" instance_name="Label8" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label8</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="L^hHVfVsF81%IMXlY71?">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="B(xyY!eEq.sWGXhtnJ!G">
+            <field name="SCREEN">About</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="$*kZ:dttQ~(J:clInwvs" x="-370" y="-1050">
+    <mutation component_type="Label" is_generic="false" instance_name="Label7" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Label7</field>
+    <statement name="DO">
+      <block type="controls_openAnotherScreen" id="^xJDstJ!HCaTxQvGw=o-">
+        <value name="SCREEN">
+          <block type="helpers_screen_names" id="%nDsS@tkvQ`S;:G_RkDz">
+            <field name="SCREEN">Singup</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="HNS1dKn_y,r1BZ2H6Pha" x="-190" y="-850">
+    <mutation component_type="MakeroidCardView" is_generic="false" instance_name="Card_View2" event_name="Click"></mutation>
+    <field name="COMPONENT_SELECTOR">Card_View2</field>
+    <statement name="DO">
+      <block type="controls_if" id="U4%iH]S-|vm8b9:VZYJt">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="(0{jG;GFx41z?xW5_S99">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="component_set_get" id="t/fUL+f;]~aWN)?t!q1z">
+                <mutation component_type="CheckBox" set_or_get="get" property_name="Checked" is_generic="false" instance_name="Checkbox1"></mutation>
+                <field name="COMPONENT_SELECTOR">Checkbox1</field>
+                <field name="PROP">Checked</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="logic_boolean" id="PxCmrfT{.c_z]%pR}6[z">
+                <field name="BOOL">TRUE</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="controls_if" id="x7}cAn414#M@gadj0)2W">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="J9@/2$|@6flS39cY0Y]r">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="text_length" id="h,yoV=oOn|{_M;Mf9dtU">
+                    <value name="VALUE">
+                      <block type="component_set_get" id=")fJskYWn1tget!q#mTuS">
+                        <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                        <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                        <field name="PROP">Text</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="text" id="vKV;pv:.V)FMA*nMNgQH">
+                    <field name="TEXT">11</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="controls_if" id="=~s,M^lWMy]qJ~Z.r7j*">
+                <mutation else="1"></mutation>
+                <value name="IF0">
+                  <block type="logic_compare" id="E45)[UC|]k%EgdjH;+c~">
+                    <field name="OP">NEQ</field>
+                    <value name="A">
+                      <block type="component_set_get" id="O^cI^L!Z}32|lceJtU]T">
+                        <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                        <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                        <field name="PROP">Text</field>
+                      </block>
+                    </value>
+                    <value name="B">
+                      <block type="text" id="i(VVx=(kI*PBxr9b~vmF">
+                        <field name="TEXT"></field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <statement name="DO0">
+                  <block type="component_set_get" id="+-%~7B6:_|sBM6axoDPa">
+                    <mutation component_type="FirebaseDB" set_or_get="set" property_name="ProjectBucket" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                    <field name="PROP">ProjectBucket</field>
+                    <value name="VALUE">
+                      <block type="text_join" id="4cF~)!]awf8@q]:6Xcj$">
+                        <mutation items="2"></mutation>
+                        <value name="ADD0">
+                          <block type="text" id=",qlqn=OR}!ji6B90Iyea">
+                            <field name="TEXT">USER/</field>
+                          </block>
+                        </value>
+                        <value name="ADD1">
+                          <block type="component_set_get" id="XQ{Sez*t#?cwtv5Fpa57">
+                            <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                            <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                            <field name="PROP">Text</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="component_method" id="{l)eq=`*rEN=[NVaCXJ}">
+                        <mutation component_type="FirebaseDB" method_name="GetValue" is_generic="false" instance_name="Firebase_Database1"></mutation>
+                        <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+                        <value name="ARG0">
+                          <block type="text" id=")cDeeS(dD9ViBC!JtnzN">
+                            <field name="TEXT">PASSWORD</field>
+                          </block>
+                        </value>
+                        <value name="ARG1">
+                          <block type="text" id="3zK3b85G?a?C1opFnmtS">
+                            <field name="TEXT"></field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </statement>
+                <statement name="ELSE">
+                  <block type="component_method" id="k(?(XlK0Vl!`Yoy1qc}0">
+                    <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                    <value name="ARG0">
+                      <block type="text" id="SS+r]m#8@q^nAw{INJg/">
+                        <field name="TEXT">Enter Password </field>
+                      </block>
+                    </value>
+                  </block>
+                </statement>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="component_method" id=";++2yQ^O[@b?JV`@JK_k">
+                <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+                <field name="COMPONENT_SELECTOR">Snackbar1</field>
+                <value name="ARG0">
+                  <block type="text" id="rBsiU)hgq5vvR*Uht#M^">
+                    <field name="TEXT">Enter 11 Digits Number </field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="component_method" id="#qP=df)5I0:fu-1Y^n!R">
+            <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+            <field name="COMPONENT_SELECTOR">Snackbar1</field>
+            <value name="ARG0">
+              <block type="text" id="_/s|OO^qX58NAa(~T[e)">
+                <field name="TEXT">You Need to read about us and Accept our rules </field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="iGYarIY8rPu]%`E_TbTT" x="-870" y="-650">
+    <mutation component_type="Form" is_generic="false" instance_name="Screen1" event_name="Initialize"></mutation>
+    <field name="COMPONENT_SELECTOR">Screen1</field>
+    <statement name="DO">
+      <block type="component_set_get" id=")2Iy1DXO0]gT9cmpQj`~">
+        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock2"></mutation>
+        <field name="COMPONENT_SELECTOR">Clock2</field>
+        <field name="PROP">TimerEnabled</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="Or]-v[#CS{rIX_aGi^M9">
+            <field name="BOOL">TRUE</field>
+          </block>
+        </value>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="|.g-:w*jq9?KRP9~5*X[" x="-870" y="-530">
+    <mutation component_type="Clock" is_generic="false" instance_name="Clock2" event_name="Timer"></mutation>
+    <field name="COMPONENT_SELECTOR">Clock2</field>
+    <statement name="DO">
+      <block type="component_set_get" id="i1u-x}2bX{1|9pf)OaVo">
+        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock2"></mutation>
+        <field name="COMPONENT_SELECTOR">Clock2</field>
+        <field name="PROP">TimerEnabled</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="kih*z}Xik_GBa}2vDQ~T">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="controls_if" id="6h6%U;*6yVOwJMMaeS![">
+            <mutation else="1"></mutation>
+            <value name="IF0">
+              <block type="logic_compare" id="VYAJP5oKX0^tGa]c8{7x">
+                <field name="OP">EQ</field>
+                <value name="A">
+                  <block type="component_method" id="SWM.k%,1.w$xGlf7x-;H">
+                    <mutation component_type="TinyDB" method_name="GetValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+                    <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+                    <value name="ARG0">
+                      <block type="text" id="G~GTC!StoJa39V%|t2Cy">
+                        <field name="TEXT">NUMBER</field>
+                      </block>
+                    </value>
+                    <value name="ARG1">
+                      <block type="text" id="Kt#[Ofd=i.1y=g7;l*OO">
+                        <field name="TEXT"></field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <value name="B">
+                  <block type="text" id="-HDR]Q55JVzX[E-Xf%TO">
+                    <field name="TEXT"></field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <statement name="DO0">
+              <block type="component_set_get" id="_hA(L$SYdt)$%8(wFhY4">
+                <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Log"></mutation>
+                <field name="COMPONENT_SELECTOR">Log</field>
+                <field name="PROP">Visible</field>
+                <value name="VALUE">
+                  <block type="logic_boolean" id="fI~tmkcM0mzfYkZi_^7(">
+                    <field name="BOOL">TRUE</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_set_get" id="I9o_^j-{tf5a8bdE?1+}">
+                    <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Vertical_Arrangement2"></mutation>
+                    <field name="COMPONENT_SELECTOR">Vertical_Arrangement2</field>
+                    <field name="PROP">Visible</field>
+                    <value name="VALUE">
+                      <block type="logic_false" id="JTsGp!E5t*dAj~+)ClZS">
+                        <field name="BOOL">FALSE</field>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </statement>
+            <statement name="ELSE">
+              <block type="controls_openAnotherScreen" id="Q-dvYGd;~B+;2VU5jiU~">
+                <value name="SCREEN">
+                  <block type="helpers_screen_names" id="jG(!F]m|o5C`E5CvYKra">
+                    <field name="SCREEN">Main</field>
+                  </block>
+                </value>
+              </block>
+            </statement>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="De|aO%mrQPrw?-uz[-ti" x="-210" y="-310">
+    <mutation component_type="FirebaseDB" is_generic="false" instance_name="Firebase_Database1" event_name="GotValue"></mutation>
+    <field name="COMPONENT_SELECTOR">Firebase_Database1</field>
+    <statement name="DO">
+      <block type="controls_if" id="swENt!rQg?dVaDx@wpaX">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="uJ9#sUj~OG?=fnkRiE=9">
+            <field name="OP">EQ</field>
+            <value name="A">
+              <block type="lexical_variable_get" id="FcYdv9MC*y8Z2gVT*^,~">
+                <mutation>
+                  <eventparam name="value"></eventparam>
+                </mutation>
+                <field name="VAR">value</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="component_set_get" id="a[(g3X[-{-f4xLz]HMq]">
+                <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box2"></mutation>
+                <field name="COMPONENT_SELECTOR">Text_Box2</field>
+                <field name="PROP">Text</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="component_method" id=".B7`$8;`|yUeNGLaq-f%">
+            <mutation component_type="Form" method_name="HideKeyboard" is_generic="false" instance_name="Screen1"></mutation>
+            <field name="COMPONENT_SELECTOR">Screen1</field>
+            <next>
+              <block type="component_set_get" id="_^,S+u#S*]|dNE^|4]=Q">
+                <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+                <field name="COMPONENT_SELECTOR">Clock1</field>
+                <field name="PROP">TimerEnabled</field>
+                <value name="VALUE">
+                  <block type="logic_boolean" id="S#)/oHg08O%)-d4Ja1Z7">
+                    <field name="BOOL">TRUE</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="component_set_get" id="^_qO{t3k(h$.p`rB;x.r">
+                    <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Log"></mutation>
+                    <field name="COMPONENT_SELECTOR">Log</field>
+                    <field name="PROP">Visible</field>
+                    <value name="VALUE">
+                      <block type="logic_false" id="I6.tLQ?gA[d2D|6k=C!s">
+                        <field name="BOOL">FALSE</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="component_set_get" id="uvd~{66kp)bJ^I=UIn$F">
+                        <mutation component_type="VerticalArrangement" set_or_get="set" property_name="Visible" is_generic="false" instance_name="Vertical_Arrangement2"></mutation>
+                        <field name="COMPONENT_SELECTOR">Vertical_Arrangement2</field>
+                        <field name="PROP">Visible</field>
+                        <value name="VALUE">
+                          <block type="logic_boolean" id="7;pU@Ey-Rt~]7[}]CVMd">
+                            <field name="BOOL">TRUE</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="component_method" id="GEdLU%42w]N_A)YN{u+Y">
+            <mutation component_type="MakeroidSnackbar" method_name="Show" is_generic="false" instance_name="Snackbar1"></mutation>
+            <field name="COMPONENT_SELECTOR">Snackbar1</field>
+            <value name="ARG0">
+              <block type="text" id="1SYsp?*pn*i|K.PL]ho*">
+                <field name="TEXT">Details Wrong </field>
+              </block>
+            </value>
+          </block>
+        </statement>
+      </block>
+    </statement>
+  </block>
+  <block type="component_event" id="yi=Nts6nXVQ%6Ne7zZkM" x="-230" y="30">
+    <mutation component_type="Clock" is_generic="false" instance_name="Clock1" event_name="Timer"></mutation>
+    <field name="COMPONENT_SELECTOR">Clock1</field>
+    <statement name="DO">
+      <block type="component_set_get" id="_MUdqA;6n?ALpZflFaUc">
+        <mutation component_type="Clock" set_or_get="set" property_name="TimerEnabled" is_generic="false" instance_name="Clock1"></mutation>
+        <field name="COMPONENT_SELECTOR">Clock1</field>
+        <field name="PROP">TimerEnabled</field>
+        <value name="VALUE">
+          <block type="logic_boolean" id="xy@c7kziMNU7U(Q1fLcD">
+            <field name="BOOL">FALSE</field>
+          </block>
+        </value>
+        <next>
+          <block type="component_method" id="wTr4p*qe4lI)KPBt7bp5">
+            <mutation component_type="TinyDB" method_name="StoreValue" is_generic="false" instance_name="Tiny_DB1"></mutation>
+            <field name="COMPONENT_SELECTOR">Tiny_DB1</field>
+            <value name="ARG0">
+              <block type="text" id="{nK}lYNE5_GH:FgfM!wH">
+                <field name="TEXT">NUMBER</field>
+              </block>
+            </value>
+            <value name="ARG1">
+              <block type="component_set_get" id="zzyBF(:{fRFIOBM.%=Bn">
+                <mutation component_type="TextBox" set_or_get="get" property_name="Text" is_generic="false" instance_name="Text_Box1"></mutation>
+                <field name="COMPONENT_SELECTOR">Text_Box1</field>
+                <field name="PROP">Text</field>
+              </block>
+            </value>
+            <next>
+              <block type="controls_openAnotherScreen" id="RF*5dP!!yfr7:$Bsk-$Q">
+                <value name="SCREEN">
+                  <block type="helpers_screen_names" id="]@27I]W~I4zMP;X[Y`05">
+                    <field name="SCREEN">Main</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <yacodeblocks ya-version="242" language-version="34"></yacodeblocks>
+</xml>
